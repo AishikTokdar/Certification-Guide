@@ -30,7 +30,7 @@ This section of the repository contains preparation guides, study materials, off
 | **AIF-C01** | AWS Certified AI Practitioner | Foundational | Ready | [AIF-C01-ai-practitioner/](AIF-C01-ai-practitioner/) |
 | **SAA-C03** | AWS Certified Solutions Architect - Associate | Associate | Ready | [SAA-C03-solutions-architect/](SAA-C03-solutions-architect/) |
 | **CLF-C02** | AWS Certified Cloud Practitioner | Foundational | Ready | [CLF-C02-cloud-practitioner/](CLF-C02-cloud-practitioner/) |
-| **DVA-C02** | AWS Certified Developer - Associate | Associate | Planned | `DVA-C02-developer-associate/` |
+| **DVA-C02** | AWS Certified Developer - Associate | Associate | Ready | [DVA-C02-developer-associate/](DVA-C02-developer-associate/) |
 
 ---
 
@@ -67,3 +67,15 @@ The complete study package for CLF-C02 is available in [**CLF-C02-cloud-practiti
 - **Modular Study Notes**: 19 categorized markdown sections (`study-notes/sections/`) and architecture diagrams adapted from `kananinirav/AWS-Certified-Cloud-Practitioner-Notes` under MIT License.
 - **Practice Test Suite**: 23 markdown practice exam sets (`practice-exams/`) with answers and explanations.
 - **Resources Catalog**: Direct links to AWS Cloud Adoption Framework, Well-Architected pillars, Christian Greciano Notion notes, and service documentation.
+
+---
+
+## Active Guide 4: AWS Certified Developer - Associate (DVA-C02)
+
+The complete study package for DVA-C02 is available in [**DVA-C02-developer-associate/**](DVA-C02-developer-associate/):
+
+- **Curated PDF Collection**: 4 standardized PDFs covering the official exam guide, concise comprehensive notes, a 70-page detailed study guide, and a 360-question scenario bank.
+- **Official Exam Blueprint**: AWS domain task statements across all 4 domains (32%/26%/24%/18%), technologies and concepts, and in-scope/out-of-scope service lists.
+- **Modular Developer Notes**: Single-file study guide plus 7 modular guides (`study-notes/sections/`) covering Lambda, API Gateway, DynamoDB, Cognito/KMS, SQS/SNS/EventBridge/Step Functions, CI/CD/SAM/CloudFormation, and CloudWatch/X-Ray.
+- **Practice Test Suite**: 6 markdown practice exam sets (`practice-exams/`) containing 387 questions adapted from the Ditectrev open-source DVA-C02 repository.
+- **Resources Catalog**: Direct links to AWS Lambda, API Gateway, DynamoDB, SAM, CodePipeline, and X-Ray developer guides.

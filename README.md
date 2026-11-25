@@ -17,6 +17,7 @@ This repository aggregates, structures, and builds upon resources from the follo
   - **AIF-C01 Exam Guide**: [AWS Certified AI Practitioner Exam Guide](https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html) | [Official Portal](https://aws.amazon.com/certification/certified-ai-practitioner/) | [Official PDF](https://docs.aws.amazon.com/pdfs/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.pdf)
   - **SAA-C03 Exam Guide**: [AWS Certified Solutions Architect - Associate Exam Guide](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html) | [Official Portal](https://aws.amazon.com/certification/certified-solutions-architect-associate/) | [Official PDF](https://docs.aws.amazon.com/pdfs/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.pdf)
   - **CLF-C02 Exam Guide**: [AWS Certified Cloud Practitioner Exam Guide](https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html) | [Official Portal](https://aws.amazon.com/certification/certified-cloud-practitioner/) | [Official PDF](https://docs.aws.amazon.com/pdfs/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.pdf)
+  - **DVA-C02 Exam Guide**: [AWS Certified Developer - Associate Exam Guide](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-02/developer-associate-02.html) | [Official Portal](https://aws.amazon.com/certification/certified-developer-associate/) | [Official PDF](https://docs.aws.amazon.com/pdfs/aws-certification/latest/developer-associate-02/developer-associate-02.pdf)
 - **Mohammed Abdullah Khan Study Notes**:
   - Author Website & Resources: [mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)
   - Material: Author of the complete exam notes incorporated in [`aws/AIF-C01-ai-practitioner/pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf`](aws/AIF-C01-ai-practitioner/pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf), [`aws/SAA-C03-solutions-architect/pdfs/01_AWS_SAA-C03_Comprehensive_Study_Notes.pdf`](aws/SAA-C03-solutions-architect/pdfs/01_AWS_SAA-C03_Comprehensive_Study_Notes.pdf), and [`aws/CLF-C02-cloud-practitioner/pdfs/01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf`](aws/CLF-C02-cloud-practitioner/pdfs/01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf).
@@ -37,6 +38,9 @@ This repository aggregates, structures, and builds upon resources from the follo
 - **Jon Bonso / Tutorials Dojo (SAA-C03 & CLF-C02)**:
   - Portal: [portal.tutorialsdojo.com](https://portal.tutorialsdojo.com/)
   - Material: SAA-C03 Study Guide and Service Comparison Cheat Sheets ([`05_AWS_SAA-C03_Tutorials_Dojo_Study_Guide_and_Cheat_Sheets.pdf`](aws/SAA-C03-solutions-architect/pdfs/05_AWS_SAA-C03_Tutorials_Dojo_Study_Guide_and_Cheat_Sheets.pdf)) and CLF-C02 Video Course Slides ([Parts 1–3](aws/CLF-C02-cloud-practitioner/pdfs/)).
+- **Ditectrev Open-Source Practice Tests (DVA-C02)**:
+  - GitHub Repository: [Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers](https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers)
+  - Material: 387 unique DVA-C02 practice questions adapted into 6 markdown practice exam sets in [`aws/DVA-C02-developer-associate/practice-exams/`](aws/DVA-C02-developer-associate/practice-exams/).
 
 ---
 
@@ -47,7 +51,7 @@ This repository aggregates, structures, and builds upon resources from the follo
 | **AWS** | **AIF-C01** | **AWS Certified AI Practitioner** | Foundational | Ready | [aws/AIF-C01-ai-practitioner/](aws/AIF-C01-ai-practitioner/) |
 | **AWS** | **SAA-C03** | **AWS Certified Solutions Architect - Associate** | Associate | Ready | [aws/SAA-C03-solutions-architect/](aws/SAA-C03-solutions-architect/) |
 | **AWS** | **CLF-C02** | **AWS Certified Cloud Practitioner** | Foundational | Ready | [aws/CLF-C02-cloud-practitioner/](aws/CLF-C02-cloud-practitioner/) |
-| **AWS** | **DVA-C02** | AWS Certified Developer - Associate | Associate | Planned | [aws/](aws/) |
+| **AWS** | **DVA-C02** | **AWS Certified Developer - Associate** | Associate | Ready | [aws/DVA-C02-developer-associate/](aws/DVA-C02-developer-associate/) |
 | **Microsoft** | **GH-900** | GitHub Foundations | Foundational | Upcoming | [microsoft/](microsoft/) |
 | **Microsoft** | **AI-900** | Microsoft Azure AI Fundamentals | Foundational | Upcoming | [microsoft/](microsoft/) |
 | **Microsoft** | **AZ-900** | Microsoft Azure Fundamentals | Foundational | Upcoming | [microsoft/](microsoft/) |
@@ -149,6 +153,23 @@ Each PDF in [`aws/CLF-C02-cloud-practitioner/pdfs/`](aws/CLF-C02-cloud-practitio
 
 ---
 
+## Featured Guide 4: AWS Certified Developer - Associate (DVA-C02)
+
+The complete guide is available at [**aws/DVA-C02-developer-associate/**](aws/DVA-C02-developer-associate/).
+
+### Detailed PDF Breakdown & Target Content
+
+Each PDF in [`aws/DVA-C02-developer-associate/pdfs/`](aws/DVA-C02-developer-associate/pdfs/) supports a specific stage of Developer Associate preparation:
+
+| File Link | Pages | Exact Content & Scope | When and How to Use |
+| :--- | :---: | :--- | :--- |
+| **[`00_AWS_DVA-C02_Official_Exam_Guide.pdf`](aws/DVA-C02-developer-associate/pdfs/00_AWS_DVA-C02_Official_Exam_Guide.pdf)** | 24 | Official AWS syllabus, task statements across 4 domains (32%/26%/24%/18%), technologies list, and in-scope/out-of-scope service lists. | **Step 0 — Scope Calibration**: Read on Day 1 to bound the syllabus and verify exact in-scope AWS developer services. |
+| **[`01_AWS_DVA-C02_Comprehensive_Study_Notes.pdf`](aws/DVA-C02-developer-associate/pdfs/01_AWS_DVA-C02_Comprehensive_Study_Notes.pdf)** | 37 | Concise domain-by-domain exam notes, exam triggers, comparison tables, and last-minute cheat sheets across all 4 official domains. | **Step 1 — Rapid Core Review**: Build fast recall of serverless, security, CI/CD, and observability decision rules. |
+| **[`02_AWS_DVA-C02_Detailed_Study_Guide.pdf`](aws/DVA-C02-developer-associate/pdfs/02_AWS_DVA-C02_Detailed_Study_Guide.pdf)** | 70 | Deep-dive concepts, SDK/API mechanics, worked examples, and exam reasoning aligned with all 13 public DVA-C02 task areas. | **Step 2 — Deep Implementation Study**: Pair with the 7 modular markdown guides in `study-notes/` to master code-level patterns. |
+| **[`03_AWS_DVA-C02_Practice_Question_Bank.pdf`](aws/DVA-C02-developer-associate/pdfs/03_AWS_DVA-C02_Practice_Question_Bank.pdf)** | 119 | 360 scenario-based practice questions with answers and short explanations organized by official domain (Q1–Q360). | **Step 3 — Scenario Drills**: Drill domain by domain, then combine with the 387 markdown questions in `practice-exams/`. |
+
+---
+
 ## Adding New Certifications
 
 To maintain structural consistency when adding new certifications, use the standardized blueprint:
@@ -172,4 +193,5 @@ To maintain structural consistency when adding new certifications, use the stand
 - Modular topic guides for SAA-C03 are adapted from [RonitSachdev/aws-saa-c03-guides](https://github.com/RonitSachdev/aws-saa-c03-guides/tree/main) under the [CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).
 - Supplemental Notion study notes are credited to Christian Greciano ([AIF-C01 Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-AI-Practitioner-AIF-C01-10386c7395e780e89ea4c70bb061451b) | [CLF-C02 Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-Cloud-Practitioner-CLF-C02-1cb86c7395e78094a7cfff1bcec54c81) | [SAA-C03 Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-Solutions-Architect-Associate-SAA-C03-917631d1eb354a1f9bb355154879358d)).
 - Course slide decks and study textbooks are credited to Stéphane Maarek ([DataCumulus](https://www.datacumulus.com/)) and Jon Bonso ([Tutorials Dojo](https://portal.tutorialsdojo.com/)).
+- DVA-C02 markdown practice exam sets (`practice-exams/practice-test-01.md` through `practice-test-06.md`) are adapted from [Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers](https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers).
 - Official exam guides and documentation excerpts are copyright Amazon Web Services, Inc. and Microsoft Corporation.

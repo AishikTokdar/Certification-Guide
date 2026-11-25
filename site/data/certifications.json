@@ -604,29 +604,124 @@
       "code": "DVA-C02",
       "title": "AWS Certified Developer - Associate",
       "level": "Associate",
-      "status": "Planned",
+      "status": "Ready",
       "description": "Proficiency in developing, deploying, and debugging cloud-based applications using AWS services, serverless architectures, CI/CD, and security best practices.",
       "path": "aws/DVA-C02-developer-associate",
       "specs": {
         "duration": "130 minutes",
-        "questions": "65 questions",
+        "questions": "65 questions (50 scored, 15 unscored)",
         "passingScore": "720 / 1000",
         "format": "Multiple choice and multiple response"
       },
       "domains": [
-        { "name": "Development with AWS Services", "weight": 32 },
-        { "name": "Security", "weight": 26 },
-        { "name": "Deployment", "weight": 24 },
-        { "name": "Troubleshooting and Optimization", "weight": 18 }
+        {
+          "name": "Domain 1: Development with AWS Services",
+          "weight": 32,
+          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-1-development-with-aws-services.md"
+        },
+        {
+          "name": "Domain 2: Security",
+          "weight": 26,
+          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-2-security.md"
+        },
+        {
+          "name": "Domain 3: Deployment",
+          "weight": 24,
+          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-3-deployment.md"
+        },
+        {
+          "name": "Domain 4: Troubleshooting and Optimization",
+          "weight": 18,
+          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-4-troubleshooting-and-optimization.md"
+        }
       ],
-      "pdfs": [],
-      "studyNotes": [],
-      "practiceTests": [],
+      "pdfs": [
+        {
+          "filename": "00_AWS_DVA-C02_Official_Exam_Guide.pdf",
+          "pages": 24,
+          "size": "245 KB",
+          "role": "Step 0: Scope Boundary",
+          "purpose": "Official AWS syllabus, task statements across Domains 1-4, technologies and concepts, and in-scope/out-of-scope service lists.",
+          "relPath": "aws/DVA-C02-developer-associate/pdfs/00_AWS_DVA-C02_Official_Exam_Guide.pdf"
+        },
+        {
+          "filename": "01_AWS_DVA-C02_Comprehensive_Study_Notes.pdf",
+          "pages": 37,
+          "size": "285 KB",
+          "role": "Step 1: Rapid Core Notes",
+          "purpose": "Concise domain-by-domain exam notes, exam triggers, comparison tables, and last-minute cheat sheets.",
+          "relPath": "aws/DVA-C02-developer-associate/pdfs/01_AWS_DVA-C02_Comprehensive_Study_Notes.pdf"
+        },
+        {
+          "filename": "02_AWS_DVA-C02_Detailed_Study_Guide.pdf",
+          "pages": 70,
+          "size": "353 KB",
+          "role": "Step 2: Deep Implementation Guide",
+          "purpose": "Detailed developer guide with worked examples, SDK/API mechanics, and exam reasoning aligned with all 13 DVA-C02 task areas.",
+          "relPath": "aws/DVA-C02-developer-associate/pdfs/02_AWS_DVA-C02_Detailed_Study_Guide.pdf"
+        },
+        {
+          "filename": "03_AWS_DVA-C02_Practice_Question_Bank.pdf",
+          "pages": 119,
+          "size": "825 KB",
+          "role": "Step 3: 360-Question Scenario Bank",
+          "purpose": "360 scenario-based practice questions with answers and short explanations organized by official exam domain.",
+          "relPath": "aws/DVA-C02-developer-associate/pdfs/03_AWS_DVA-C02_Practice_Question_Bank.pdf"
+        }
+      ],
+      "studyNotes": [
+        {
+          "title": "Complete Single-File Developer Study Guide",
+          "file": "aws/DVA-C02-developer-associate/study-notes/study-guide.md"
+        },
+        {
+          "title": "IAM, STS, Cognito, KMS & Secrets",
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/01-iam-sts-cognito-security.md"
+        },
+        {
+          "title": "AWS Lambda & Serverless Patterns",
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/02-aws-lambda-serverless.md"
+        },
+        {
+          "title": "Amazon API Gateway & AppSync",
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/03-api-gateway-appsync.md"
+        },
+        {
+          "title": "Amazon DynamoDB & Data Stores",
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/04-dynamodb-and-data-stores.md"
+        },
+        {
+          "title": "Messaging, Streaming & Step Functions",
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/05-messaging-streaming-orchestration.md"
+        },
+        {
+          "title": "CI/CD, SAM, CloudFormation & Beanstalk",
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/06-cicd-iac-and-containers.md"
+        },
+        {
+          "title": "CloudWatch, X-Ray & Troubleshooting",
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/07-monitoring-tracing-optimization.md"
+        }
+      ],
+      "practiceTests": [
+        { "name": "387 Practice Questions Overview", "file": "aws/DVA-C02-developer-associate/practice-exams/tests-overview.md" },
+        { "name": "Practice Test 01 (Q1-Q65)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-01.md" },
+        { "name": "Practice Test 02 (Q66-Q130)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-02.md" },
+        { "name": "Practice Test 03 (Q131-Q195)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-03.md" },
+        { "name": "Practice Test 04 (Q196-Q260)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-04.md" },
+        { "name": "Practice Test 05 (Q261-Q325)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-05.md" },
+        { "name": "Practice Test 06 (Q326-Q387)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-06.md" }
+      ],
       "sources": [
         {
-          "title": "AWS Official Developer Associate Exam Guide",
+          "title": "Official AWS Developer Associate Exam Guide",
           "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-02/developer-associate-02.html",
-          "type": "Official Documentation"
+          "type": "Primary Documentation"
+        },
+        {
+          "title": "Ditectrev DVA-C02 Open-Source Practice Tests (387 Questions)",
+          "url": "https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers",
+          "type": "Open-Source Practice Question Bank"
         }
       ]
     },
