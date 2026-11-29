@@ -36,6 +36,10 @@ jobs:
           cp -r aws/SAA-C03-solutions-architect/pdfs/* dist/aws/SAA-C03-solutions-architect/pdfs/
           mkdir -p dist/aws/CLF-C02-cloud-practitioner/pdfs
           cp -r aws/CLF-C02-cloud-practitioner/pdfs/* dist/aws/CLF-C02-cloud-practitioner/pdfs/
+          mkdir -p dist/aws/DVA-C02-developer-associate/pdfs
+          cp -r aws/DVA-C02-developer-associate/pdfs/* dist/aws/DVA-C02-developer-associate/pdfs/
+          mkdir -p dist/microsoft/GH-900-github-foundations/pdfs
+          cp -r microsoft/GH-900-github-foundations/pdfs/* dist/microsoft/GH-900-github-foundations/pdfs/
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5

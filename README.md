@@ -41,6 +41,10 @@ This repository aggregates, structures, and builds upon resources from the follo
 - **Ditectrev Open-Source Practice Tests (DVA-C02)**:
   - GitHub Repository: [Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers](https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers)
   - Material: 387 unique DVA-C02 practice questions adapted into 6 markdown practice exam sets in [`aws/DVA-C02-developer-associate/practice-exams/`](aws/DVA-C02-developer-associate/practice-exams/).
+- **Microsoft Learn & Michael Kenntenich (`mkennten`) (GH-900)**:
+  - Official Study Guide: [Microsoft Learn GH-900 Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900)
+  - Open-Source Repository: [mkennten/GH-900-Files](https://github.com/mkennten/GH-900-Files) (MIT License, Copyright (c) 2025 Michael Kenntenich)
+  - Material: 7-domain official syllabus, Git/GitHub command cheat sheets, workflow guides, and 293 practice questions in [`microsoft/GH-900-github-foundations/`](microsoft/GH-900-github-foundations/).
 
 ---
 
@@ -52,7 +56,7 @@ This repository aggregates, structures, and builds upon resources from the follo
 | **AWS** | **SAA-C03** | **AWS Certified Solutions Architect - Associate** | Associate | Ready | [aws/SAA-C03-solutions-architect/](aws/SAA-C03-solutions-architect/) |
 | **AWS** | **CLF-C02** | **AWS Certified Cloud Practitioner** | Foundational | Ready | [aws/CLF-C02-cloud-practitioner/](aws/CLF-C02-cloud-practitioner/) |
 | **AWS** | **DVA-C02** | **AWS Certified Developer - Associate** | Associate | Ready | [aws/DVA-C02-developer-associate/](aws/DVA-C02-developer-associate/) |
-| **Microsoft** | **GH-900** | GitHub Foundations | Foundational | Upcoming | [microsoft/](microsoft/) |
+| **Microsoft** | **GH-900** | **GitHub Foundations** | Foundational | Ready | [microsoft/GH-900-github-foundations/](microsoft/GH-900-github-foundations/) |
 | **Microsoft** | **AI-900** | Microsoft Azure AI Fundamentals | Foundational | Upcoming | [microsoft/](microsoft/) |
 | **Microsoft** | **AZ-900** | Microsoft Azure Fundamentals | Foundational | Upcoming | [microsoft/](microsoft/) |
 
@@ -170,6 +174,22 @@ Each PDF in [`aws/DVA-C02-developer-associate/pdfs/`](aws/DVA-C02-developer-asso
 
 ---
 
+## Featured Guide 5: GitHub Foundations (GH-900)
+
+The complete guide is available at [**microsoft/GH-900-github-foundations/**](microsoft/GH-900-github-foundations/).
+
+### Detailed PDF Breakdown & Target Content
+
+Each PDF in [`microsoft/GH-900-github-foundations/pdfs/`](microsoft/GH-900-github-foundations/pdfs/) supports a specific stage of GitHub Foundations preparation:
+
+| File Link | Pages | Exact Content & Scope | When and How to Use |
+| :--- | :---: | :--- | :--- |
+| **[`01_MS_GH-900_Comprehensive_Study_Notes.pdf`](microsoft/GH-900-github-foundations/pdfs/01_MS_GH-900_Comprehensive_Study_Notes.pdf)** | 39 | Concise domain-by-domain exam notes, comparisons, exam triggers, and rapid revision across all 7 GH-900 domains. | **Step 1 — Core Revision**: Read cover-to-cover to lock in GitHub Flow, roles, Actions, Copilot, Codespaces, and security rules. |
+| **[`02_MS_GH-900_Detailed_Study_Guide.pdf`](microsoft/GH-900-github-foundations/pdfs/02_MS_GH-900_Detailed_Study_Guide.pdf)** | 60 | Detailed walkthroughs, practical workflows, and exam reasoning aligned with the Microsoft Learn GH-900 objectives. | **Step 2 — Deep Study**: Pair with the 6 modular markdown guides in `study-notes/` for detailed workflow mechanics. |
+| **[`03_MS_GH-900_Practice_Question_Bank.pdf`](microsoft/GH-900-github-foundations/pdfs/03_MS_GH-900_Practice_Question_Bank.pdf)** | 78 | 293 practice questions with answers and short explanations across single-choice, multiple-response, ordering, and matching formats. | **Step 3 — Exam Simulation**: Drill all 293 questions in PDF or via the 5 markdown sets in `practice-exams/`. |
+
+---
+
 ## Adding New Certifications
 
 To maintain structural consistency when adding new certifications, use the standardized blueprint:
@@ -194,4 +214,5 @@ To maintain structural consistency when adding new certifications, use the stand
 - Supplemental Notion study notes are credited to Christian Greciano ([AIF-C01 Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-AI-Practitioner-AIF-C01-10386c7395e780e89ea4c70bb061451b) | [CLF-C02 Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-Cloud-Practitioner-CLF-C02-1cb86c7395e78094a7cfff1bcec54c81) | [SAA-C03 Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-Solutions-Architect-Associate-SAA-C03-917631d1eb354a1f9bb355154879358d)).
 - Course slide decks and study textbooks are credited to Stéphane Maarek ([DataCumulus](https://www.datacumulus.com/)) and Jon Bonso ([Tutorials Dojo](https://portal.tutorialsdojo.com/)).
 - DVA-C02 markdown practice exam sets (`practice-exams/practice-test-01.md` through `practice-test-06.md`) are adapted from [Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers](https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers).
+- GH-900 cheat sheets and workflow examples are adapted from [mkennten/GH-900-Files](https://github.com/mkennten/GH-900-Files) by Michael Kenntenich (MIT License).
 - Official exam guides and documentation excerpts are copyright Amazon Web Services, Inc. and Microsoft Corporation.

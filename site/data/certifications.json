@@ -349,94 +349,6 @@
       ]
     },
     {
-      "id": "ai-900",
-      "provider": "microsoft",
-      "code": "AI-900",
-      "title": "Microsoft Azure AI Fundamentals",
-      "level": "Foundational",
-      "status": "Upcoming",
-      "description": "Foundational knowledge of machine learning and artificial intelligence concepts and related Microsoft Azure services.",
-      "path": "microsoft/AI-900-azure-ai-fundamentals",
-      "specs": {
-        "duration": "45-60 minutes",
-        "questions": "40-50 questions",
-        "passingScore": "700 / 1000",
-        "format": "Multiple choice, drag-and-drop"
-      },
-      "domains": [
-        {
-          "name": "Describe Artificial Intelligence workloads and considerations",
-          "weight": 20
-        },
-        {
-          "name": "Describe fundamental principles of machine learning on Azure",
-          "weight": 25
-        },
-        {
-          "name": "Describe features of computer vision workloads on Azure",
-          "weight": 20
-        },
-        {
-          "name": "Describe features of Natural Language Processing (NLP) workloads on Azure",
-          "weight": 20
-        },
-        {
-          "name": "Describe features of generative AI workloads on Azure",
-          "weight": 15
-        }
-      ],
-      "pdfs": [],
-      "studyNotes": [],
-      "practiceTests": [],
-      "sources": [
-        {
-          "title": "Microsoft Learn AI-900 Study Guide",
-          "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900",
-          "type": "Official Documentation"
-        }
-      ]
-    },
-    {
-      "id": "az-900",
-      "provider": "microsoft",
-      "code": "AZ-900",
-      "title": "Microsoft Azure Fundamentals",
-      "level": "Foundational",
-      "status": "Upcoming",
-      "description": "Foundational level knowledge of cloud concepts and core Azure services, management tools, security, and governance.",
-      "path": "microsoft/AZ-900-azure-fundamentals",
-      "specs": {
-        "duration": "45-60 minutes",
-        "questions": "35-50 questions",
-        "passingScore": "700 / 1000",
-        "format": "Multiple choice, matching"
-      },
-      "domains": [
-        {
-          "name": "Describe cloud concepts",
-          "weight": 30
-        },
-        {
-          "name": "Describe Azure architecture and services",
-          "weight": 40
-        },
-        {
-          "name": "Describe Azure management and governance",
-          "weight": 30
-        }
-      ],
-      "pdfs": [],
-      "studyNotes": [],
-      "practiceTests": [],
-      "sources": [
-        {
-          "title": "Microsoft Learn AZ-900 Study Guide",
-          "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
-          "type": "Official Documentation"
-        }
-      ]
-    },
-    {
       "id": "clf-c02",
       "provider": "aws",
       "code": "CLF-C02",
@@ -558,12 +470,30 @@
         }
       ],
       "practiceTests": [
-        { "name": "23 Practice Exams Overview", "file": "aws/CLF-C02-cloud-practitioner/practice-exams/tests-overview.md" },
-        { "name": "Practice Test 01", "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-01.md" },
-        { "name": "Practice Test 02", "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-02.md" },
-        { "name": "Practice Test 03", "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-03.md" },
-        { "name": "Practice Test 04", "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-04.md" },
-        { "name": "Practice Test 05", "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-05.md" }
+        {
+          "name": "23 Practice Exams Overview",
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/tests-overview.md"
+        },
+        {
+          "name": "Practice Test 01",
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-01.md"
+        },
+        {
+          "name": "Practice Test 02",
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-02.md"
+        },
+        {
+          "name": "Practice Test 03",
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-03.md"
+        },
+        {
+          "name": "Practice Test 04",
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-04.md"
+        },
+        {
+          "name": "Practice Test 05",
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-05.md"
+        }
       ],
       "sources": [
         {
@@ -704,13 +634,34 @@
         }
       ],
       "practiceTests": [
-        { "name": "387 Practice Questions Overview", "file": "aws/DVA-C02-developer-associate/practice-exams/tests-overview.md" },
-        { "name": "Practice Test 01 (Q1-Q65)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-01.md" },
-        { "name": "Practice Test 02 (Q66-Q130)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-02.md" },
-        { "name": "Practice Test 03 (Q131-Q195)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-03.md" },
-        { "name": "Practice Test 04 (Q196-Q260)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-04.md" },
-        { "name": "Practice Test 05 (Q261-Q325)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-05.md" },
-        { "name": "Practice Test 06 (Q326-Q387)", "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-06.md" }
+        {
+          "name": "387 Practice Questions Overview",
+          "file": "aws/DVA-C02-developer-associate/practice-exams/tests-overview.md"
+        },
+        {
+          "name": "Practice Test 01 (Q1-Q65)",
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-01.md"
+        },
+        {
+          "name": "Practice Test 02 (Q66-Q130)",
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-02.md"
+        },
+        {
+          "name": "Practice Test 03 (Q131-Q195)",
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-03.md"
+        },
+        {
+          "name": "Practice Test 04 (Q196-Q260)",
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-04.md"
+        },
+        {
+          "name": "Practice Test 05 (Q261-Q325)",
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-05.md"
+        },
+        {
+          "name": "Practice Test 06 (Q326-Q387)",
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-06.md"
+        }
       ],
       "sources": [
         {
@@ -731,31 +682,231 @@
       "code": "GH-900",
       "title": "GitHub Foundations",
       "level": "Foundational",
-      "status": "Upcoming",
-      "description": "Foundational knowledge of Git, GitHub repositories, collaboration workflows, GitHub Actions, Copilot, security, and project management.",
+      "status": "Ready",
+      "description": "Foundational knowledge of Git, GitHub repositories, collaboration workflows, GitHub Actions, Copilot, Codespaces, security, and project management.",
       "path": "microsoft/GH-900-github-foundations",
       "specs": {
         "duration": "100 minutes",
         "questions": "40-60 questions",
         "passingScore": "700 / 1000",
-        "format": "Multiple choice and multiple response"
+        "format": "Single choice, multiple response, ordering, and matching"
       },
       "domains": [
-        { "name": "Understand Git and GitHub basics", "weight": 25 },
-        { "name": "Work with GitHub repositories", "weight": 15 },
-        { "name": "Collaborate using GitHub", "weight": 15 },
-        { "name": "Apply modern development practices", "weight": 15 },
-        { "name": "Understand privacy, security, and administration", "weight": 15 },
-        { "name": "Manage projects with GitHub", "weight": 10 },
-        { "name": "Explore the GitHub community", "weight": 5 }
+        {
+          "name": "Domain 1: Understand Git and GitHub basics",
+          "weight": 28,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-1-git-and-github-basics.md"
+        },
+        {
+          "name": "Domain 2: Work with GitHub repositories",
+          "weight": 13,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-2-work-with-github-repositories.md"
+        },
+        {
+          "name": "Domain 3: Collaborate using GitHub",
+          "weight": 13,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-3-collaborate-using-github.md"
+        },
+        {
+          "name": "Domain 4: Apply modern development practices",
+          "weight": 13,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-4-modern-development-practices.md"
+        },
+        {
+          "name": "Domain 5: Manage projects with GitHub",
+          "weight": 8,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-5-manage-projects-with-github.md"
+        },
+        {
+          "name": "Domain 6: Understand privacy, security, and administration",
+          "weight": 13,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-6-privacy-security-and-administration.md"
+        },
+        {
+          "name": "Domain 7: Explore the GitHub community",
+          "weight": 7,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-7-explore-the-github-community.md"
+        }
+      ],
+      "pdfs": [
+        {
+          "filename": "01_MS_GH-900_Comprehensive_Study_Notes.pdf",
+          "pages": 39,
+          "size": "168 KB",
+          "role": "Step 1: Rapid Core Notes",
+          "purpose": "Concise domain-by-domain exam notes, comparisons, exam triggers, and rapid revision across all 7 domains.",
+          "relPath": "microsoft/GH-900-github-foundations/pdfs/01_MS_GH-900_Comprehensive_Study_Notes.pdf"
+        },
+        {
+          "filename": "02_MS_GH-900_Detailed_Study_Guide.pdf",
+          "pages": 60,
+          "size": "201 KB",
+          "role": "Step 2: Deep Study Guide",
+          "purpose": "Detailed study guide covering concepts, practical workflows, and exam reasoning across all 7 GH-900 domains.",
+          "relPath": "microsoft/GH-900-github-foundations/pdfs/02_MS_GH-900_Detailed_Study_Guide.pdf"
+        },
+        {
+          "filename": "03_MS_GH-900_Practice_Question_Bank.pdf",
+          "pages": 78,
+          "size": "207 KB",
+          "role": "Step 3: 293-Question Bank",
+          "purpose": "293 practice questions with answers and short explanations across single-choice, multiple-response, ordering, and matching items.",
+          "relPath": "microsoft/GH-900-github-foundations/pdfs/03_MS_GH-900_Practice_Question_Bank.pdf"
+        }
+      ],
+      "studyNotes": [
+        {
+          "title": "Complete Single-File GH-900 Study Guide",
+          "file": "microsoft/GH-900-github-foundations/study-notes/study-guide.md"
+        },
+        {
+          "title": "Git and GitHub Basics",
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/01-git-and-github-basics.md"
+        },
+        {
+          "title": "Repositories and Collaboration",
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/02-repositories-and-collaboration.md"
+        },
+        {
+          "title": "GitHub Actions, Copilot & Codespaces",
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/03-actions-copilot-codespaces.md"
+        },
+        {
+          "title": "Managing Projects with GitHub",
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/04-projects-and-management.md"
+        },
+        {
+          "title": "Privacy, Security & Administration",
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/05-privacy-security-and-administration.md"
+        },
+        {
+          "title": "Open-Source & GitHub Community",
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/06-opensource-and-community.md"
+        }
+      ],
+      "practiceTests": [
+        {
+          "name": "293 Practice Questions Overview",
+          "file": "microsoft/GH-900-github-foundations/practice-exams/tests-overview.md"
+        },
+        {
+          "name": "Practice Test 01 (Q1-Q60)",
+          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-01.md"
+        },
+        {
+          "name": "Practice Test 02 (Q61-Q120)",
+          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-02.md"
+        },
+        {
+          "name": "Practice Test 03 (Q121-Q180)",
+          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-03.md"
+        },
+        {
+          "name": "Practice Test 04 (Q181-Q240)",
+          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-04.md"
+        },
+        {
+          "name": "Practice Test 05 (Q241-Q293)",
+          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-05.md"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Microsoft Learn Official GH-900 Study Guide",
+          "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+          "type": "Primary Documentation"
+        },
+        {
+          "title": "Michael Kenntenich (mkennten) GH-900 Course Files",
+          "url": "https://github.com/mkennten/GH-900-Files",
+          "type": "Open-Source Cheat Sheets & Guides (MIT License)"
+        }
+      ]
+    },
+    {
+      "id": "ai-900",
+      "provider": "microsoft",
+      "code": "AI-900",
+      "title": "Microsoft Azure AI Fundamentals",
+      "level": "Foundational",
+      "status": "Planned",
+      "description": "Foundational concepts of artificial intelligence, machine learning, computer vision, NLP, and generative AI workloads on Microsoft Azure.",
+      "path": "microsoft",
+      "specs": {
+        "duration": "45 minutes",
+        "questions": "40-60 questions",
+        "passingScore": "700 / 1000",
+        "format": "Multiple choice and drag-and-drop"
+      },
+      "domains": [
+        {
+          "name": "Describe Artificial Intelligence workloads and considerations",
+          "weight": 20
+        },
+        {
+          "name": "Describe fundamental principles of machine learning on Azure",
+          "weight": 25
+        },
+        {
+          "name": "Describe features of computer vision workloads on Azure",
+          "weight": 20
+        },
+        {
+          "name": "Describe features of Natural Language Processing workloads on Azure",
+          "weight": 20
+        },
+        {
+          "name": "Describe features of generative AI workloads on Azure",
+          "weight": 15
+        }
       ],
       "pdfs": [],
       "studyNotes": [],
       "practiceTests": [],
       "sources": [
         {
-          "title": "Microsoft Learn GH-900 Study Guide",
-          "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+          "title": "Microsoft Learn AI-900 Study Guide",
+          "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900",
+          "type": "Official Documentation"
+        }
+      ]
+    },
+    {
+      "id": "az-900",
+      "provider": "microsoft",
+      "code": "AZ-900",
+      "title": "Microsoft Azure Fundamentals",
+      "level": "Foundational",
+      "status": "Planned",
+      "description": "Foundational knowledge of cloud concepts, core Azure architectural components, compute, networking, storage, governance, and cost management.",
+      "path": "microsoft",
+      "specs": {
+        "duration": "45 minutes",
+        "questions": "40-60 questions",
+        "passingScore": "700 / 1000",
+        "format": "Multiple choice and drag-and-drop"
+      },
+      "domains": [
+        {
+          "name": "Describe cloud concepts",
+          "weight": 30
+        },
+        {
+          "name": "Describe Azure architecture and services",
+          "weight": 40
+        },
+        {
+          "name": "Describe Azure management and governance",
+          "weight": 30
+        }
+      ],
+      "pdfs": [],
+      "studyNotes": [],
+      "practiceTests": [],
+      "sources": [
+        {
+          "title": "Microsoft Learn AZ-900 Study Guide",
+          "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
           "type": "Official Documentation"
         }
       ]

@@ -21,9 +21,20 @@ This section of the repository contains preparation materials, study notes, chea
 
 | Exam Code | Certification Title | Solution Area | Status | Planned Directory |
 | :---: | :--- | :---: | :---: | :--- |
-| **GH-900** | GitHub Foundations | Developer Tools & Collaboration | Upcoming | `GH-900-github-foundations/` |
+| **GH-900** | GitHub Foundations | Developer Tools & Collaboration | Ready | [GH-900-github-foundations/](GH-900-github-foundations/) |
 | **AI-900** | Microsoft Azure AI Fundamentals | AI & Machine Learning | Upcoming | `AI-900-azure-ai-fundamentals/` |
 | **AZ-900** | Microsoft Azure Fundamentals | Cloud Infrastructure | Upcoming | `AZ-900-azure-fundamentals/` |
+
+---
+
+## Active Guide 1: GitHub Foundations (GH-900)
+
+The complete study package for GH-900 is available in [**GH-900-github-foundations/**](GH-900-github-foundations/):
+
+- **Curated PDF Collection**: 3 standardized PDFs (`01_MS_GH-900_Comprehensive_Study_Notes.pdf`, `02_MS_GH-900_Detailed_Study_Guide.pdf`, `03_MS_GH-900_Practice_Question_Bank.pdf`) covering all 7 official domains and 293 practice questions.
+- **Official Exam Blueprint**: Microsoft Learn GH-900 skills measured across all 7 domains (effective January 2026).
+- **Modular Study Notes**: Single-file study guide plus 6 modular domain guides (`study-notes/sections/`) incorporating command cheat sheets from [mkennten/GH-900-Files](https://github.com/mkennten/GH-900-Files) (MIT License).
+- **Practice Test Suite**: 5 markdown practice exam sets (`practice-exams/`) containing 293 questions with answers and explanations.
 
 ---
 

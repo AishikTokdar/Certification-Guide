@@ -91,6 +91,9 @@ function renderCards() {
       cert.description.toLowerCase().includes(query) ||
       (cert.domains || []).some(d => d.name.toLowerCase().includes(query));
     return matchesFilter && matchesSearch;
+  }).sort((a, b) => {
+    const rank = s => (s === "Ready" ? 0 : s === "Planned" ? 1 : 2);
+    return rank(a.status) - rank(b.status);
   });
 
   if (filtered.length === 0) {
