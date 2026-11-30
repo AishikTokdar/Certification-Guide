@@ -19,7 +19,7 @@ This guide consolidates and structures materials derived from the following sour
    - Resource Portal: [https://www.mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)
    - Material: AWS Certified AI Practitioner Complete Exam Notes ([`pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf`](pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf)), containing domain-by-domain breakdowns, exam-trigger tables, and domain cheatsheets condensed for exam week.
 
-3. **Nirav Kanan Open-Source Study Notes Repository**:
+3. **Nirav Kanani Open-Source Study Notes Repository**:
    - Repository: [kananinirav/aws-certified-ai-practitioner-study-notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master)
    - Content: Modular section notes, concept summaries, architectural diagrams, AI/ML glossary, and 7 practice test sets (licensed under MIT).
 
@@ -149,6 +149,6 @@ aws/AIF-C01-ai-practitioner/
 ## Credits & Attribution
 
 - **Mohammed Abdullah Khan**: Author of the complete exam notes ([mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)), incorporated in `01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf`.
-- **Nirav Kanan**: Creator of the [aws-certified-ai-practitioner-study-notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes) repository, whose modular notes and practice tests are structured under `study-notes/` and `practice-exams/` under the MIT License.
+- **Nirav Kanani**: Creator of the [aws-certified-ai-practitioner-study-notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes) repository, whose modular notes and practice tests are structured under `study-notes/` and `practice-exams/` under the MIT License.
 - **Christian Greciano**: Compiler of the [AWS AI Practitioner (AIF-C01) Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-AI-Practitioner-AIF-C01-10386c7395e780e89ea4c70bb061451b), referenced for supplemental AIF-C01 study coverage.
 - **Amazon Web Services**: For official exam blueprint specifications, domain guidelines, and training materials.

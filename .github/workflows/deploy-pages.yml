@@ -24,22 +24,16 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Assemble Static Distribution
-        run: |
-          mkdir -p dist
-          # Copy website source files
-          cp -r site/* dist/
-          # Copy PDFs preserving the repository directory hierarchy
-          mkdir -p dist/aws/AIF-C01-ai-practitioner/pdfs
-          cp -r aws/AIF-C01-ai-practitioner/pdfs/* dist/aws/AIF-C01-ai-practitioner/pdfs/
-          mkdir -p dist/aws/SAA-C03-solutions-architect/pdfs
-          cp -r aws/SAA-C03-solutions-architect/pdfs/* dist/aws/SAA-C03-solutions-architect/pdfs/
-          mkdir -p dist/aws/CLF-C02-cloud-practitioner/pdfs
-          cp -r aws/CLF-C02-cloud-practitioner/pdfs/* dist/aws/CLF-C02-cloud-practitioner/pdfs/
-          mkdir -p dist/aws/DVA-C02-developer-associate/pdfs
-          cp -r aws/DVA-C02-developer-associate/pdfs/* dist/aws/DVA-C02-developer-associate/pdfs/
-          mkdir -p dist/microsoft/GH-900-github-foundations/pdfs
-          cp -r microsoft/GH-900-github-foundations/pdfs/* dist/microsoft/GH-900-github-foundations/pdfs/
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check Showcase Behavior
+        run: node --test tests/site.test.mjs
+
+      - name: Validate Catalog and Assemble Static Distribution
+        run: node scripts/build-site.mjs
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5

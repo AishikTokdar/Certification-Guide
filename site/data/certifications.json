@@ -13,7 +13,7 @@
       "title": "AWS Certified AI Practitioner",
       "level": "Foundational",
       "status": "Ready",
-      "description": "Foundational credential validating overall understanding of AI, machine learning, and generative AI concepts and associated AWS cloud services.",
+      "description": "Machine learning, generative AI, Bedrock, and responsible AI on AWS.",
       "path": "aws/AIF-C01-ai-practitioner",
       "specs": {
         "duration": "85 minutes",
@@ -25,27 +25,52 @@
         {
           "name": "Domain 1: Fundamentals of AI and ML",
           "weight": 20,
-          "file": "aws/AIF-C01-ai-practitioner/official-guide/domains/domain-1-fundamentals-of-ai-and-ml.md"
+          "file": "aws/AIF-C01-ai-practitioner/official-guide/domains/domain-1-fundamentals-of-ai-and-ml.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 2: Fundamentals of Generative AI",
           "weight": 24,
-          "file": "aws/AIF-C01-ai-practitioner/official-guide/domains/domain-2-fundamentals-of-genai.md"
+          "file": "aws/AIF-C01-ai-practitioner/official-guide/domains/domain-2-fundamentals-of-genai.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 3: Applications of Foundation Models",
           "weight": 28,
-          "file": "aws/AIF-C01-ai-practitioner/official-guide/domains/domain-3-applications-of-foundation-models.md"
+          "file": "aws/AIF-C01-ai-practitioner/official-guide/domains/domain-3-applications-of-foundation-models.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 4: Guidelines for Responsible AI",
           "weight": 14,
-          "file": "aws/AIF-C01-ai-practitioner/official-guide/domains/domain-4-guidelines-for-responsible-ai.md"
+          "file": "aws/AIF-C01-ai-practitioner/official-guide/domains/domain-4-guidelines-for-responsible-ai.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 5: Security, Compliance, and Governance",
           "weight": 14,
-          "file": "aws/AIF-C01-ai-practitioner/official-guide/domains/domain-5-security-compliance-and-governance.md"
+          "file": "aws/AIF-C01-ai-practitioner/official-guide/domains/domain-5-security-compliance-and-governance.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+            "note": "Official exam objectives."
+          }
         }
       ],
       "pdfs": [
@@ -55,7 +80,13 @@
           "size": "256 KB",
           "role": "Step 0: Scope Boundary",
           "purpose": "Official syllabus, task statements 1.1-5.2, in-scope service catalogue, and scoring criteria.",
-          "relPath": "aws/AIF-C01-ai-practitioner/pdfs/00_AWS_AIF-C01_Official_Exam_Guide.pdf"
+          "relPath": "aws/AIF-C01-ai-practitioner/pdfs/00_AWS_AIF-C01_Official_Exam_Guide.pdf",
+          "title": "Official Exam Guide",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "filename": "01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf",
@@ -63,7 +94,13 @@
           "size": "1.0 MB",
           "role": "Step 1: Core Textbook",
           "purpose": "Domain-by-domain narrative textbook covering ML hierarchy, Bedrock parameters, prompt engineering, and domain cheatsheets by Mohammed Abdullah Khan.",
-          "relPath": "aws/AIF-C01-ai-practitioner/pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf"
+          "relPath": "aws/AIF-C01-ai-practitioner/pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf",
+          "title": "Comprehensive Study Notes",
+          "credit": {
+            "name": "Mohammed Abdullah Khan",
+            "url": "https://www.mohammedabdullahkhan.com/resources",
+            "note": "Author named on the PDF cover."
+          }
         },
         {
           "filename": "02_AWS_AIF-C01_Exam_Cheat_Sheet_and_Decision_Rules.pdf",
@@ -71,7 +108,14 @@
           "size": "97 KB",
           "role": "Step 2: Rapid Revision & Lookup",
           "purpose": "Tabular revision sheet: service decision rules, evaluation metrics (Precision, Recall, F1, AUC-ROC), and exam traps.",
-          "relPath": "aws/AIF-C01-ai-practitioner/pdfs/02_AWS_AIF-C01_Exam_Cheat_Sheet_and_Decision_Rules.pdf"
+          "relPath": "aws/AIF-C01-ai-practitioner/pdfs/02_AWS_AIF-C01_Exam_Cheat_Sheet_and_Decision_Rules.pdf",
+          "title": "Exam Cheat Sheet and Decision Rules",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "filename": "03_AWS_AIF-C01_Gap_Closer_and_Edge_Cases.pdf",
@@ -79,7 +123,14 @@
           "size": "87 KB",
           "role": "Step 3: Closing Omitted Topics",
           "purpose": "ML pipeline mechanics (EDA, pre-processing, feature engineering, hyperparameters), cost levers (Budgets vs Cost Explorer), supporting data services (Glue DataBrew, EMR, Redshift, ElastiCache, EKS), and 16 targeted gap questions.",
-          "relPath": "aws/AIF-C01-ai-practitioner/pdfs/03_AWS_AIF-C01_Gap_Closer_and_Edge_Cases.pdf"
+          "relPath": "aws/AIF-C01-ai-practitioner/pdfs/03_AWS_AIF-C01_Gap_Closer_and_Edge_Cases.pdf",
+          "title": "Gap Closer and Edge Cases",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "filename": "04_AWS_AIF-C01_Practice_Question_Bank.pdf",
@@ -87,75 +138,162 @@
           "size": "323 KB",
           "role": "Step 4: Full Exam Simulation",
           "purpose": "200 scenario-based questions mapped to exam task statements with full rationales for correct options and distractors.",
-          "relPath": "aws/AIF-C01-ai-practitioner/pdfs/04_AWS_AIF-C01_Practice_Question_Bank.pdf"
+          "relPath": "aws/AIF-C01-ai-practitioner/pdfs/04_AWS_AIF-C01_Practice_Question_Bank.pdf",
+          "title": "Practice Question Bank",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         }
       ],
       "studyNotes": [
         {
           "title": "Complete Single-File Study Guide",
-          "file": "aws/AIF-C01-ai-practitioner/study-notes/study-guide.md"
+          "file": "aws/AIF-C01-ai-practitioner/study-notes/study-guide.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "AI and ML Terminology Glossary",
-          "file": "aws/AIF-C01-ai-practitioner/study-notes/glossary.md"
+          "file": "aws/AIF-C01-ai-practitioner/study-notes/glossary.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "Amazon Bedrock Deep Dive",
-          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/gen-ai/amazon-bedrock.md"
+          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/gen-ai/amazon-bedrock.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "Prompt Engineering Techniques",
-          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/gen-ai/prompt-engineering.md"
+          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/gen-ai/prompt-engineering.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "Amazon SageMaker Services",
-          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/sagemaker/aws-sagemaker.md"
+          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/sagemaker/aws-sagemaker.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "AWS Managed AI Services Summary",
-          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/aws-managed-ai-services/aws-ai-services-summary.md"
+          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/aws-managed-ai-services/aws-ai-services-summary.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "Responsible AI Guidelines",
-          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/ai-challenges-and-responsibilities/responsible-ai.md"
+          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/ai-challenges-and-responsibilities/responsible-ai.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "AI Security and Privacy",
-          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/ai-challenges-and-responsibilities/security-and-privacy.md"
+          "file": "aws/AIF-C01-ai-practitioner/study-notes/section/ai-challenges-and-responsibilities/security-and-privacy.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Adapted community notes · MIT license"
+          }
         }
       ],
       "practiceTests": [
         {
           "name": "Practice Test 1",
-          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-01.md"
+          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-01.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 2",
-          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-02.md"
+          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-02.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 3",
-          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-03.md"
+          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-03.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 4",
-          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-04.md"
+          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-04.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 5",
-          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-05.md"
+          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-05.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 6",
-          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-06.md"
+          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-06.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 7",
-          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-07.md"
+          "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-07.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Tests Overview & Scoring",
-          "file": "aws/AIF-C01-ai-practitioner/practice-exams/tests-overview.md"
+          "file": "aws/AIF-C01-ai-practitioner/practice-exams/tests-overview.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         }
       ],
       "sources": [
@@ -170,7 +308,7 @@
           "type": "Study Notes (AIF-C01 Complete Notes)"
         },
         {
-          "title": "Nirav Kanan Community Study Notes & Practice Tests",
+          "title": "Nirav Kanani Community Study Notes & Practice Tests",
           "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
           "type": "Open-Source Community Notes (MIT License)"
         },
@@ -188,7 +326,7 @@
       "title": "AWS Certified Solutions Architect - Associate",
       "level": "Associate",
       "status": "Ready",
-      "description": "Associate-level credential validating ability to design secure, resilient, high-performing, and cost-optimized architectures on AWS based on the Well-Architected Framework.",
+      "description": "Designing secure, resilient, and cost-aware architectures on AWS.",
       "path": "aws/SAA-C03-solutions-architect",
       "specs": {
         "duration": "130 minutes",
@@ -200,22 +338,42 @@
         {
           "name": "Domain 1: Design Secure Architectures",
           "weight": 30,
-          "file": "aws/SAA-C03-solutions-architect/official-guide/domains/domain-1-design-secure-architectures.md"
+          "file": "aws/SAA-C03-solutions-architect/official-guide/domains/domain-1-design-secure-architectures.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 2: Design Resilient Architectures",
           "weight": 26,
-          "file": "aws/SAA-C03-solutions-architect/official-guide/domains/domain-2-design-resilient-architectures.md"
+          "file": "aws/SAA-C03-solutions-architect/official-guide/domains/domain-2-design-resilient-architectures.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 3: Design High-Performing Architectures",
           "weight": 24,
-          "file": "aws/SAA-C03-solutions-architect/official-guide/domains/domain-3-design-high-performing-architectures.md"
+          "file": "aws/SAA-C03-solutions-architect/official-guide/domains/domain-3-design-high-performing-architectures.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 4: Design Cost-Optimized Architectures",
           "weight": 20,
-          "file": "aws/SAA-C03-solutions-architect/official-guide/domains/domain-4-design-cost-optimized-architectures.md"
+          "file": "aws/SAA-C03-solutions-architect/official-guide/domains/domain-4-design-cost-optimized-architectures.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+            "note": "Official exam objectives."
+          }
         }
       ],
       "pdfs": [
@@ -225,7 +383,13 @@
           "size": "288 KB",
           "role": "Step 0: Scope Boundary",
           "purpose": "Official AWS curriculum (v1.1), task statements 1.1-4.4, technologies list, and in-scope/out-of-scope service lists.",
-          "relPath": "aws/SAA-C03-solutions-architect/pdfs/00_AWS_SAA-C03_Official_Exam_Guide.pdf"
+          "relPath": "aws/SAA-C03-solutions-architect/pdfs/00_AWS_SAA-C03_Official_Exam_Guide.pdf",
+          "title": "Official Exam Guide",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "filename": "01_AWS_SAA-C03_Comprehensive_Study_Notes.pdf",
@@ -233,7 +397,13 @@
           "size": "987 KB",
           "role": "Step 1: Core Textbook",
           "purpose": "Domain-by-domain narrative exam notes, trigger tables, quick-fire contrast table, Feynman self-tests, and per-domain cheatsheets by Mohammed Abdullah Khan.",
-          "relPath": "aws/SAA-C03-solutions-architect/pdfs/01_AWS_SAA-C03_Comprehensive_Study_Notes.pdf"
+          "relPath": "aws/SAA-C03-solutions-architect/pdfs/01_AWS_SAA-C03_Comprehensive_Study_Notes.pdf",
+          "title": "Comprehensive Study Notes",
+          "credit": {
+            "name": "Mohammed Abdullah Khan",
+            "url": "https://www.mohammedabdullahkhan.com/resources",
+            "note": "Author named on the PDF cover."
+          }
         },
         {
           "filename": "02_AWS_SAA-C03_Exam_Cheat_Sheet_and_Decision_Rules.pdf",
@@ -241,7 +411,14 @@
           "size": "88 KB",
           "role": "Step 2: Rapid Lookup & Traps",
           "purpose": "Keyword decoder, 12 reference architecture shapes, numbers to memorize, Top 24 traps, v1.1 gap addendum, and ports table.",
-          "relPath": "aws/SAA-C03-solutions-architect/pdfs/02_AWS_SAA-C03_Exam_Cheat_Sheet_and_Decision_Rules.pdf"
+          "relPath": "aws/SAA-C03-solutions-architect/pdfs/02_AWS_SAA-C03_Exam_Cheat_Sheet_and_Decision_Rules.pdf",
+          "title": "Exam Cheat Sheet and Decision Rules",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "filename": "03_AWS_SAA-C03_Exam_Readiness_Guide_and_Gap_Audit.pdf",
@@ -249,7 +426,14 @@
           "size": "72 KB",
           "role": "Step 3: Coverage Audit & Labs",
           "purpose": "Complete coverage matrix across all 179 syllabus bullets and 117 services mapped to Q1-Q515, scope calibration, 12 hands-on labs, and study schedules.",
-          "relPath": "aws/SAA-C03-solutions-architect/pdfs/03_AWS_SAA-C03_Exam_Readiness_Guide_and_Gap_Audit.pdf"
+          "relPath": "aws/SAA-C03-solutions-architect/pdfs/03_AWS_SAA-C03_Exam_Readiness_Guide_and_Gap_Audit.pdf",
+          "title": "Exam Readiness Guide and Gap Audit",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "filename": "04_AWS_SAA-C03_Practice_Question_Bank.pdf",
@@ -257,7 +441,14 @@
           "size": "999 KB",
           "role": "Step 4: 515-Question Bank",
           "purpose": "515 original scenario questions (Volumes 1-7) including dedicated gap-closer sets (Vol 6 & 7) with full distractor rationales and answer keys.",
-          "relPath": "aws/SAA-C03-solutions-architect/pdfs/04_AWS_SAA-C03_Practice_Question_Bank.pdf"
+          "relPath": "aws/SAA-C03-solutions-architect/pdfs/04_AWS_SAA-C03_Practice_Question_Bank.pdf",
+          "title": "Practice Question Bank",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "filename": "05_AWS_SAA-C03_Tutorials_Dojo_Study_Guide_and_Cheat_Sheets.pdf",
@@ -265,7 +456,13 @@
           "size": "18.6 MB",
           "role": "Step 5: Service Deep Dives",
           "purpose": "Tutorials Dojo study guide by Jon Bonso with deep architectural breakdowns and extensive service-vs-service comparison cheat sheets.",
-          "relPath": "aws/SAA-C03-solutions-architect/pdfs/05_AWS_SAA-C03_Tutorials_Dojo_Study_Guide_and_Cheat_Sheets.pdf"
+          "relPath": "aws/SAA-C03-solutions-architect/pdfs/05_AWS_SAA-C03_Tutorials_Dojo_Study_Guide_and_Cheat_Sheets.pdf",
+          "title": "Tutorials Dojo Study Guide and Cheat Sheets",
+          "credit": {
+            "name": "Jon Bonso / Tutorials Dojo",
+            "url": "https://portal.tutorialsdojo.com/",
+            "note": "Publisher material; original terms apply."
+          }
         },
         {
           "filename": "06_AWS_SAA-C03_Notion_Visual_Notebook.pdf",
@@ -273,51 +470,109 @@
           "size": "48.5 MB",
           "role": "Step 6: Visual Course Notebook",
           "purpose": "Comprehensive visual study notebook by Christian Greciano (Sections I-IV) covering diagrams, console configs, and whitepapers.",
-          "relPath": "aws/SAA-C03-solutions-architect/pdfs/06_AWS_SAA-C03_Notion_Visual_Notebook.pdf"
+          "relPath": "aws/SAA-C03-solutions-architect/pdfs/06_AWS_SAA-C03_Notion_Visual_Notebook.pdf",
+          "title": "Notion Visual Notebook",
+          "credit": {
+            "name": "Christian Greciano",
+            "url": "https://psychedelic-cuticle-e74.notion.site/AWS-Solutions-Architect-Associate-SAA-C03-917631d1eb354a1f9bb355154879358d",
+            "note": "Notion notebook export; credited in the repository."
+          }
         }
       ],
       "studyNotes": [
         {
           "title": "37 Topic Guides Study Index",
-          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/00-README.md"
+          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/00-README.md",
+          "credit": {
+            "name": "RonitSachdev",
+            "url": "https://github.com/RonitSachdev/aws-saa-c03-guides",
+            "note": "Adapted topic guides · CC BY 4.0"
+          }
         },
         {
           "title": "VPC Architecture & Networking",
-          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/06-VPC.md"
+          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/06-VPC.md",
+          "credit": {
+            "name": "RonitSachdev",
+            "url": "https://github.com/RonitSachdev/aws-saa-c03-guides",
+            "note": "Adapted topic guides · CC BY 4.0"
+          }
         },
         {
           "title": "Amazon S3 Storage & Security",
-          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/02-S3.md"
+          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/02-S3.md",
+          "credit": {
+            "name": "RonitSachdev",
+            "url": "https://github.com/RonitSachdev/aws-saa-c03-guides",
+            "note": "Adapted topic guides · CC BY 4.0"
+          }
         },
         {
           "title": "Amazon RDS & Aurora (Multi-AZ vs Replicas)",
-          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/09-RDS-Aurora.md"
+          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/09-RDS-Aurora.md",
+          "credit": {
+            "name": "RonitSachdev",
+            "url": "https://github.com/RonitSachdev/aws-saa-c03-guides",
+            "note": "Adapted topic guides · CC BY 4.0"
+          }
         },
         {
           "title": "SQS, SNS & Kinesis Decoupling",
-          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/17-SQS-SNS-Kinesis.md"
+          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/17-SQS-SNS-Kinesis.md",
+          "credit": {
+            "name": "RonitSachdev",
+            "url": "https://github.com/RonitSachdev/aws-saa-c03-guides",
+            "note": "Adapted topic guides · CC BY 4.0"
+          }
         },
         {
           "title": "AWS IAM Policy Evaluation & SCPs",
-          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/01-IAM.md"
+          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/01-IAM.md",
+          "credit": {
+            "name": "RonitSachdev",
+            "url": "https://github.com/RonitSachdev/aws-saa-c03-guides",
+            "note": "Adapted topic guides · CC BY 4.0"
+          }
         },
         {
           "title": "Gap-Fill Services (MGN, DMS, ACM, SSM)",
-          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/37-GapFill-Services.md"
+          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/37-GapFill-Services.md",
+          "credit": {
+            "name": "RonitSachdev",
+            "url": "https://github.com/RonitSachdev/aws-saa-c03-guides",
+            "note": "Adapted topic guides · CC BY 4.0"
+          }
         },
         {
           "title": "Exam Traps & Key Patterns",
-          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/36-Exam-Traps-KeyPatterns.md"
+          "file": "aws/SAA-C03-solutions-architect/study-notes/topic-guides/36-Exam-Traps-KeyPatterns.md",
+          "credit": {
+            "name": "RonitSachdev",
+            "url": "https://github.com/RonitSachdev/aws-saa-c03-guides",
+            "note": "Adapted topic guides · CC BY 4.0"
+          }
         }
       ],
       "practiceTests": [
         {
           "name": "515-Question Bank Volume Guide",
-          "file": "aws/SAA-C03-solutions-architect/practice-exams/README.md"
+          "file": "aws/SAA-C03-solutions-architect/practice-exams/README.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "name": "Readiness Matrix & Benchmarks",
-          "file": "aws/SAA-C03-solutions-architect/practice-exams/tests-overview.md"
+          "file": "aws/SAA-C03-solutions-architect/practice-exams/tests-overview.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         }
       ],
       "sources": [
@@ -355,7 +610,7 @@
       "title": "AWS Certified Cloud Practitioner",
       "level": "Foundational",
       "status": "Ready",
-      "description": "Overall understanding of the AWS Cloud platform, covering cloud concepts, security, technology, billing, and pricing.",
+      "description": "Cloud concepts, core AWS services, security, pricing, and support.",
       "path": "aws/CLF-C02-cloud-practitioner",
       "specs": {
         "duration": "90 minutes",
@@ -367,22 +622,42 @@
         {
           "name": "Domain 1: Cloud Concepts",
           "weight": 24,
-          "file": "aws/CLF-C02-cloud-practitioner/official-guide/domains/domain-1-cloud-concepts.md"
+          "file": "aws/CLF-C02-cloud-practitioner/official-guide/domains/domain-1-cloud-concepts.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 2: Security and Compliance",
           "weight": 30,
-          "file": "aws/CLF-C02-cloud-practitioner/official-guide/domains/domain-2-security-and-compliance.md"
+          "file": "aws/CLF-C02-cloud-practitioner/official-guide/domains/domain-2-security-and-compliance.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 3: Cloud Technology and Services",
           "weight": 34,
-          "file": "aws/CLF-C02-cloud-practitioner/official-guide/domains/domain-3-cloud-technology-and-services.md"
+          "file": "aws/CLF-C02-cloud-practitioner/official-guide/domains/domain-3-cloud-technology-and-services.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 4: Billing, Pricing, and Support",
           "weight": 12,
-          "file": "aws/CLF-C02-cloud-practitioner/official-guide/domains/domain-4-billing-pricing-and-support.md"
+          "file": "aws/CLF-C02-cloud-practitioner/official-guide/domains/domain-4-billing-pricing-and-support.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+            "note": "Official exam objectives."
+          }
         }
       ],
       "pdfs": [
@@ -392,7 +667,13 @@
           "size": "299 KB",
           "role": "Step 0: Scope Boundary",
           "purpose": "Official AWS curriculum, task statements 1.1-4.4, technologies list, and in-scope/out-of-scope service lists.",
-          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/00_AWS_CLF-C02_Official_Exam_Guide.pdf"
+          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/00_AWS_CLF-C02_Official_Exam_Guide.pdf",
+          "title": "Official Exam Guide",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "filename": "01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf",
@@ -400,7 +681,13 @@
           "size": "1.0 MB",
           "role": "Step 1: Core Textbook",
           "purpose": "Domain-by-domain narrative exam notes, trigger tables, quick-fire contrast table, Feynman self-tests, and per-domain cheatsheets by Mohammed Abdullah Khan.",
-          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf"
+          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf",
+          "title": "Comprehensive Study Notes",
+          "credit": {
+            "name": "Mohammed Abdullah Khan",
+            "url": "https://www.mohammedabdullahkhan.com/resources",
+            "note": "Author named on the PDF cover."
+          }
         },
         {
           "filename": "02_AWS_CLF-C02_Course_Slides_Stephane_Maarek.pdf",
@@ -408,7 +695,13 @@
           "size": "24.8 MB",
           "role": "Step 2: Visual Course Slides",
           "purpose": "Complete 493-page AWS Cloud Practitioner lecture slide deck by Stephane Maarek covering core AWS services, security, and pricing.",
-          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/02_AWS_CLF-C02_Course_Slides_Stephane_Maarek.pdf"
+          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/02_AWS_CLF-C02_Course_Slides_Stephane_Maarek.pdf",
+          "title": "Course Slides Stephane Maarek",
+          "credit": {
+            "name": "Stéphane Maarek / DataCumulus",
+            "url": "https://www.datacumulus.com/",
+            "note": "Course slides. Copyright and distribution terms remain with the author."
+          }
         },
         {
           "filename": "03_AWS_CLF-C02_Tutorials_Dojo_Video_Course_Slides_Part1.pdf",
@@ -416,7 +709,13 @@
           "size": "52.7 MB",
           "role": "Step 3A: Visual Deep Dive (Part 1)",
           "purpose": "Tutorials Dojo video course slides by Jon Bonso (Pages 1-371): Cloud computing fundamentals, global infrastructure, IAM, and core compute.",
-          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/03_AWS_CLF-C02_Tutorials_Dojo_Video_Course_Slides_Part1.pdf"
+          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/03_AWS_CLF-C02_Tutorials_Dojo_Video_Course_Slides_Part1.pdf",
+          "title": "Tutorials Dojo Video Course Slides Part 1",
+          "credit": {
+            "name": "Jon Bonso / Tutorials Dojo",
+            "url": "https://portal.tutorialsdojo.com/",
+            "note": "Publisher material; original terms apply."
+          }
         },
         {
           "filename": "04_AWS_CLF-C02_Tutorials_Dojo_Video_Course_Slides_Part2.pdf",
@@ -424,7 +723,13 @@
           "size": "37.0 MB",
           "role": "Step 3B: Visual Deep Dive (Part 2)",
           "purpose": "Tutorials Dojo video course slides by Jon Bonso (Pages 372-742): Storage, databases, VPC networking, content delivery, and decoupling.",
-          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/04_AWS_CLF-C02_Tutorials_Dojo_Video_Course_Slides_Part2.pdf"
+          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/04_AWS_CLF-C02_Tutorials_Dojo_Video_Course_Slides_Part2.pdf",
+          "title": "Tutorials Dojo Video Course Slides Part 2",
+          "credit": {
+            "name": "Jon Bonso / Tutorials Dojo",
+            "url": "https://portal.tutorialsdojo.com/",
+            "note": "Publisher material; original terms apply."
+          }
         },
         {
           "filename": "05_AWS_CLF-C02_Tutorials_Dojo_Video_Course_Slides_Part3.pdf",
@@ -432,67 +737,143 @@
           "size": "34.9 MB",
           "role": "Step 3C: Visual Deep Dive (Part 3)",
           "purpose": "Tutorials Dojo video course slides by Jon Bonso (Pages 743-1113): Security, monitoring, billing/support plans, and Well-Architected comparisons.",
-          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/05_AWS_CLF-C02_Tutorials_Dojo_Video_Course_Slides_Part3.pdf"
+          "relPath": "aws/CLF-C02-cloud-practitioner/pdfs/05_AWS_CLF-C02_Tutorials_Dojo_Video_Course_Slides_Part3.pdf",
+          "title": "Tutorials Dojo Video Course Slides Part 3",
+          "credit": {
+            "name": "Jon Bonso / Tutorials Dojo",
+            "url": "https://portal.tutorialsdojo.com/",
+            "note": "Publisher material; original terms apply."
+          }
         }
       ],
       "studyNotes": [
         {
           "title": "Complete Single-File Study Outline",
-          "file": "aws/CLF-C02-cloud-practitioner/study-notes/study-guide.md"
+          "file": "aws/CLF-C02-cloud-practitioner/study-notes/study-guide.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "Cloud Computing & Global Infrastructure",
-          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/cloud_computing.md"
+          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/cloud_computing.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "AWS IAM & Access Management",
-          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/iam.md"
+          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/iam.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "Amazon EC2 & Pricing Models",
-          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/ec2.md"
+          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/ec2.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "Amazon S3 & Hybrid Storage",
-          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/s3.md"
+          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/s3.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "Amazon VPC Networking",
-          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/vpc.md"
+          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/vpc.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "Security & Compliance Services",
-          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/security_compliance.md"
+          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/security_compliance.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Adapted community notes · MIT license"
+          }
         },
         {
           "title": "Account Management, Billing & Support",
-          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/account_management_billing_support.md"
+          "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/account_management_billing_support.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Adapted community notes · MIT license"
+          }
         }
       ],
       "practiceTests": [
         {
           "name": "23 Practice Exams Overview",
-          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/tests-overview.md"
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/tests-overview.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 01",
-          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-01.md"
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-01.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 02",
-          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-02.md"
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-02.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 03",
-          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-03.md"
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-03.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 04",
-          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-04.md"
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-04.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         },
         {
           "name": "Practice Test 05",
-          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-05.md"
+          "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-05.md",
+          "credit": {
+            "name": "Nirav Kanani (kananinirav)",
+            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
+            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+          }
         }
       ],
       "sources": [
@@ -507,7 +888,7 @@
           "type": "Study Notes (CLF-C02 Complete Notes)"
         },
         {
-          "title": "Nirav Kanan Cloud Practitioner Notes & 23 Practice Exams",
+          "title": "Nirav Kanani Cloud Practitioner Notes & 23 Practice Exams",
           "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
           "type": "Open-Source Community Notes (MIT License)"
         },
@@ -535,7 +916,7 @@
       "title": "AWS Certified Developer - Associate",
       "level": "Associate",
       "status": "Ready",
-      "description": "Proficiency in developing, deploying, and debugging cloud-based applications using AWS services, serverless architectures, CI/CD, and security best practices.",
+      "description": "Building and debugging AWS applications, from serverless patterns to deployment.",
       "path": "aws/DVA-C02-developer-associate",
       "specs": {
         "duration": "130 minutes",
@@ -547,22 +928,42 @@
         {
           "name": "Domain 1: Development with AWS Services",
           "weight": 32,
-          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-1-development-with-aws-services.md"
+          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-1-development-with-aws-services.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-02/developer-associate-02.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 2: Security",
           "weight": 26,
-          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-2-security.md"
+          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-2-security.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-02/developer-associate-02.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 3: Deployment",
           "weight": 24,
-          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-3-deployment.md"
+          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-3-deployment.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-02/developer-associate-02.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Domain 4: Troubleshooting and Optimization",
           "weight": 18,
-          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-4-troubleshooting-and-optimization.md"
+          "file": "aws/DVA-C02-developer-associate/official-guide/domains/domain-4-troubleshooting-and-optimization.md",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-02/developer-associate-02.html",
+            "note": "Official exam objectives."
+          }
         }
       ],
       "pdfs": [
@@ -572,7 +973,13 @@
           "size": "245 KB",
           "role": "Step 0: Scope Boundary",
           "purpose": "Official AWS syllabus, task statements across Domains 1-4, technologies and concepts, and in-scope/out-of-scope service lists.",
-          "relPath": "aws/DVA-C02-developer-associate/pdfs/00_AWS_DVA-C02_Official_Exam_Guide.pdf"
+          "relPath": "aws/DVA-C02-developer-associate/pdfs/00_AWS_DVA-C02_Official_Exam_Guide.pdf",
+          "title": "Official Exam Guide",
+          "credit": {
+            "name": "Amazon Web Services",
+            "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-02/developer-associate-02.html",
+            "note": "Official exam objectives."
+          }
         },
         {
           "filename": "01_AWS_DVA-C02_Comprehensive_Study_Notes.pdf",
@@ -580,7 +987,14 @@
           "size": "285 KB",
           "role": "Step 1: Rapid Core Notes",
           "purpose": "Concise domain-by-domain exam notes, exam triggers, comparison tables, and last-minute cheat sheets.",
-          "relPath": "aws/DVA-C02-developer-associate/pdfs/01_AWS_DVA-C02_Comprehensive_Study_Notes.pdf"
+          "relPath": "aws/DVA-C02-developer-associate/pdfs/01_AWS_DVA-C02_Comprehensive_Study_Notes.pdf",
+          "title": "Comprehensive Study Notes",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "filename": "02_AWS_DVA-C02_Detailed_Study_Guide.pdf",
@@ -588,7 +1002,14 @@
           "size": "353 KB",
           "role": "Step 2: Deep Implementation Guide",
           "purpose": "Detailed developer guide with worked examples, SDK/API mechanics, and exam reasoning aligned with all 13 DVA-C02 task areas.",
-          "relPath": "aws/DVA-C02-developer-associate/pdfs/02_AWS_DVA-C02_Detailed_Study_Guide.pdf"
+          "relPath": "aws/DVA-C02-developer-associate/pdfs/02_AWS_DVA-C02_Detailed_Study_Guide.pdf",
+          "title": "Detailed Study Guide",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "filename": "03_AWS_DVA-C02_Practice_Question_Bank.pdf",
@@ -596,71 +1017,161 @@
           "size": "825 KB",
           "role": "Step 3: 360-Question Scenario Bank",
           "purpose": "360 scenario-based practice questions with answers and short explanations organized by official exam domain.",
-          "relPath": "aws/DVA-C02-developer-associate/pdfs/03_AWS_DVA-C02_Practice_Question_Bank.pdf"
+          "relPath": "aws/DVA-C02-developer-associate/pdfs/03_AWS_DVA-C02_Practice_Question_Bank.pdf",
+          "title": "Practice Question Bank",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         }
       ],
       "studyNotes": [
         {
           "title": "Complete Single-File Developer Study Guide",
-          "file": "aws/DVA-C02-developer-associate/study-notes/study-guide.md"
+          "file": "aws/DVA-C02-developer-associate/study-notes/study-guide.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "title": "IAM, STS, Cognito, KMS & Secrets",
-          "file": "aws/DVA-C02-developer-associate/study-notes/sections/01-iam-sts-cognito-security.md"
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/01-iam-sts-cognito-security.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "title": "AWS Lambda & Serverless Patterns",
-          "file": "aws/DVA-C02-developer-associate/study-notes/sections/02-aws-lambda-serverless.md"
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/02-aws-lambda-serverless.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "title": "Amazon API Gateway & AppSync",
-          "file": "aws/DVA-C02-developer-associate/study-notes/sections/03-api-gateway-appsync.md"
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/03-api-gateway-appsync.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "title": "Amazon DynamoDB & Data Stores",
-          "file": "aws/DVA-C02-developer-associate/study-notes/sections/04-dynamodb-and-data-stores.md"
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/04-dynamodb-and-data-stores.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "title": "Messaging, Streaming & Step Functions",
-          "file": "aws/DVA-C02-developer-associate/study-notes/sections/05-messaging-streaming-orchestration.md"
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/05-messaging-streaming-orchestration.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "title": "CI/CD, SAM, CloudFormation & Beanstalk",
-          "file": "aws/DVA-C02-developer-associate/study-notes/sections/06-cicd-iac-and-containers.md"
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/06-cicd-iac-and-containers.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "title": "CloudWatch, X-Ray & Troubleshooting",
-          "file": "aws/DVA-C02-developer-associate/study-notes/sections/07-monitoring-tracing-optimization.md"
+          "file": "aws/DVA-C02-developer-associate/study-notes/sections/07-monitoring-tracing-optimization.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         }
       ],
       "practiceTests": [
         {
           "name": "387 Practice Questions Overview",
-          "file": "aws/DVA-C02-developer-associate/practice-exams/tests-overview.md"
+          "file": "aws/DVA-C02-developer-associate/practice-exams/tests-overview.md",
+          "credit": {
+            "name": "Ditectrev contributors",
+            "url": "https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers",
+            "note": "Adapted markdown question sets. Overview compiled for this repository; the separate PDF bank has different provenance."
+          }
         },
         {
           "name": "Practice Test 01 (Q1-Q65)",
-          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-01.md"
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-01.md",
+          "credit": {
+            "name": "Ditectrev contributors",
+            "url": "https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers",
+            "note": "Adapted markdown question sets. Overview compiled for this repository; the separate PDF bank has different provenance."
+          }
         },
         {
           "name": "Practice Test 02 (Q66-Q130)",
-          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-02.md"
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-02.md",
+          "credit": {
+            "name": "Ditectrev contributors",
+            "url": "https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers",
+            "note": "Adapted markdown question sets. Overview compiled for this repository; the separate PDF bank has different provenance."
+          }
         },
         {
           "name": "Practice Test 03 (Q131-Q195)",
-          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-03.md"
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-03.md",
+          "credit": {
+            "name": "Ditectrev contributors",
+            "url": "https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers",
+            "note": "Adapted markdown question sets. Overview compiled for this repository; the separate PDF bank has different provenance."
+          }
         },
         {
           "name": "Practice Test 04 (Q196-Q260)",
-          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-04.md"
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-04.md",
+          "credit": {
+            "name": "Ditectrev contributors",
+            "url": "https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers",
+            "note": "Adapted markdown question sets. Overview compiled for this repository; the separate PDF bank has different provenance."
+          }
         },
         {
           "name": "Practice Test 05 (Q261-Q325)",
-          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-05.md"
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-05.md",
+          "credit": {
+            "name": "Ditectrev contributors",
+            "url": "https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers",
+            "note": "Adapted markdown question sets. Overview compiled for this repository; the separate PDF bank has different provenance."
+          }
         },
         {
           "name": "Practice Test 06 (Q326-Q387)",
-          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-06.md"
+          "file": "aws/DVA-C02-developer-associate/practice-exams/practice-test-06.md",
+          "credit": {
+            "name": "Ditectrev contributors",
+            "url": "https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers",
+            "note": "Adapted markdown question sets. Overview compiled for this repository; the separate PDF bank has different provenance."
+          }
         }
       ],
       "sources": [
@@ -683,7 +1194,7 @@
       "title": "GitHub Foundations",
       "level": "Foundational",
       "status": "Ready",
-      "description": "Foundational knowledge of Git, GitHub repositories, collaboration workflows, GitHub Actions, Copilot, Codespaces, security, and project management.",
+      "description": "Git, repositories, pull requests, Actions, and day-to-day collaboration on GitHub.",
       "path": "microsoft/GH-900-github-foundations",
       "specs": {
         "duration": "100 minutes",
@@ -694,38 +1205,80 @@
       "domains": [
         {
           "name": "Domain 1: Understand Git and GitHub basics",
-          "weight": 28,
-          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-1-git-and-github-basics.md"
+          "weight": 27.5,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-1-git-and-github-basics.md",
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+            "note": "Official exam objectives."
+          },
+          "weightLabel": "25–30%"
         },
         {
           "name": "Domain 2: Work with GitHub repositories",
-          "weight": 13,
-          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-2-work-with-github-repositories.md"
+          "weight": 12.5,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-2-work-with-github-repositories.md",
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+            "note": "Official exam objectives."
+          },
+          "weightLabel": "10–15%"
         },
         {
           "name": "Domain 3: Collaborate using GitHub",
-          "weight": 13,
-          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-3-collaborate-using-github.md"
+          "weight": 12.5,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-3-collaborate-using-github.md",
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+            "note": "Official exam objectives."
+          },
+          "weightLabel": "10–15%"
         },
         {
           "name": "Domain 4: Apply modern development practices",
-          "weight": 13,
-          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-4-modern-development-practices.md"
+          "weight": 12.5,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-4-modern-development-practices.md",
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+            "note": "Official exam objectives."
+          },
+          "weightLabel": "10–15%"
         },
         {
           "name": "Domain 5: Manage projects with GitHub",
-          "weight": 8,
-          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-5-manage-projects-with-github.md"
+          "weight": 7.5,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-5-manage-projects-with-github.md",
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+            "note": "Official exam objectives."
+          },
+          "weightLabel": "5–10%"
         },
         {
           "name": "Domain 6: Understand privacy, security, and administration",
-          "weight": 13,
-          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-6-privacy-security-and-administration.md"
+          "weight": 12.5,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-6-privacy-security-and-administration.md",
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+            "note": "Official exam objectives."
+          },
+          "weightLabel": "10–15%"
         },
         {
           "name": "Domain 7: Explore the GitHub community",
-          "weight": 7,
-          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-7-explore-the-github-community.md"
+          "weight": 7.5,
+          "file": "microsoft/GH-900-github-foundations/official-guide/domains/domain-7-explore-the-github-community.md",
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+            "note": "Official exam objectives."
+          },
+          "weightLabel": "5–10%"
         }
       ],
       "pdfs": [
@@ -735,7 +1288,14 @@
           "size": "168 KB",
           "role": "Step 1: Rapid Core Notes",
           "purpose": "Concise domain-by-domain exam notes, comparisons, exam triggers, and rapid revision across all 7 domains.",
-          "relPath": "microsoft/GH-900-github-foundations/pdfs/01_MS_GH-900_Comprehensive_Study_Notes.pdf"
+          "relPath": "microsoft/GH-900-github-foundations/pdfs/01_MS_GH-900_Comprehensive_Study_Notes.pdf",
+          "title": "Comprehensive Study Notes",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "filename": "02_MS_GH-900_Detailed_Study_Guide.pdf",
@@ -743,7 +1303,14 @@
           "size": "201 KB",
           "role": "Step 2: Deep Study Guide",
           "purpose": "Detailed study guide covering concepts, practical workflows, and exam reasoning across all 7 GH-900 domains.",
-          "relPath": "microsoft/GH-900-github-foundations/pdfs/02_MS_GH-900_Detailed_Study_Guide.pdf"
+          "relPath": "microsoft/GH-900-github-foundations/pdfs/02_MS_GH-900_Detailed_Study_Guide.pdf",
+          "title": "Detailed Study Guide",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "filename": "03_MS_GH-900_Practice_Question_Bank.pdf",
@@ -751,63 +1318,141 @@
           "size": "207 KB",
           "role": "Step 3: 293-Question Bank",
           "purpose": "293 practice questions with answers and short explanations across single-choice, multiple-response, ordering, and matching items.",
-          "relPath": "microsoft/GH-900-github-foundations/pdfs/03_MS_GH-900_Practice_Question_Bank.pdf"
+          "relPath": "microsoft/GH-900-github-foundations/pdfs/03_MS_GH-900_Practice_Question_Bank.pdf",
+          "title": "Practice Question Bank",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         }
       ],
       "studyNotes": [
         {
           "title": "Complete Single-File GH-900 Study Guide",
-          "file": "microsoft/GH-900-github-foundations/study-notes/study-guide.md"
+          "file": "microsoft/GH-900-github-foundations/study-notes/study-guide.md",
+          "credit": {
+            "name": "Includes material by Michael Kenntenich",
+            "url": "https://github.com/mkennten/GH-900-Files",
+            "note": "Command and workflow examples adapted in part · MIT license. This does not establish authorship of the complete guide."
+          }
         },
         {
           "title": "Git and GitHub Basics",
-          "file": "microsoft/GH-900-github-foundations/study-notes/sections/01-git-and-github-basics.md"
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/01-git-and-github-basics.md",
+          "credit": {
+            "name": "Includes material by Michael Kenntenich",
+            "url": "https://github.com/mkennten/GH-900-Files",
+            "note": "Command and workflow examples adapted in part · MIT license. This does not establish authorship of the complete guide."
+          }
         },
         {
           "title": "Repositories and Collaboration",
-          "file": "microsoft/GH-900-github-foundations/study-notes/sections/02-repositories-and-collaboration.md"
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/02-repositories-and-collaboration.md",
+          "credit": {
+            "name": "Includes material by Michael Kenntenich",
+            "url": "https://github.com/mkennten/GH-900-Files",
+            "note": "Command and workflow examples adapted in part · MIT license. This does not establish authorship of the complete guide."
+          }
         },
         {
           "title": "GitHub Actions, Copilot & Codespaces",
-          "file": "microsoft/GH-900-github-foundations/study-notes/sections/03-actions-copilot-codespaces.md"
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/03-actions-copilot-codespaces.md",
+          "credit": {
+            "name": "Includes material by Michael Kenntenich",
+            "url": "https://github.com/mkennten/GH-900-Files",
+            "note": "Command and workflow examples adapted in part · MIT license. This does not establish authorship of the complete guide."
+          }
         },
         {
           "title": "Managing Projects with GitHub",
-          "file": "microsoft/GH-900-github-foundations/study-notes/sections/04-projects-and-management.md"
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/04-projects-and-management.md",
+          "credit": {
+            "name": "Includes material by Michael Kenntenich",
+            "url": "https://github.com/mkennten/GH-900-Files",
+            "note": "Command and workflow examples adapted in part · MIT license. This does not establish authorship of the complete guide."
+          }
         },
         {
           "title": "Privacy, Security & Administration",
-          "file": "microsoft/GH-900-github-foundations/study-notes/sections/05-privacy-security-and-administration.md"
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/05-privacy-security-and-administration.md",
+          "credit": {
+            "name": "Includes material by Michael Kenntenich",
+            "url": "https://github.com/mkennten/GH-900-Files",
+            "note": "Command and workflow examples adapted in part · MIT license. This does not establish authorship of the complete guide."
+          }
         },
         {
           "title": "Open-Source & GitHub Community",
-          "file": "microsoft/GH-900-github-foundations/study-notes/sections/06-opensource-and-community.md"
+          "file": "microsoft/GH-900-github-foundations/study-notes/sections/06-opensource-and-community.md",
+          "credit": {
+            "name": "Includes material by Michael Kenntenich",
+            "url": "https://github.com/mkennten/GH-900-Files",
+            "note": "Command and workflow examples adapted in part · MIT license. This does not establish authorship of the complete guide."
+          }
         }
       ],
       "practiceTests": [
         {
           "name": "293 Practice Questions Overview",
-          "file": "microsoft/GH-900-github-foundations/practice-exams/tests-overview.md"
+          "file": "microsoft/GH-900-github-foundations/practice-exams/tests-overview.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "name": "Practice Test 01 (Q1-Q60)",
-          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-01.md"
+          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-01.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "name": "Practice Test 02 (Q61-Q120)",
-          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-02.md"
+          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-02.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "name": "Practice Test 03 (Q121-Q180)",
-          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-03.md"
+          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-03.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "name": "Practice Test 04 (Q181-Q240)",
-          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-04.md"
+          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-04.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         },
         {
           "name": "Practice Test 05 (Q241-Q293)",
-          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-05.md"
+          "file": "microsoft/GH-900-github-foundations/practice-exams/practice-test-05.md",
+          "credit": {
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Created by Aishik Tokdar using Codex and Claude.",
+            "tools": "Codex and Claude"
+          }
         }
       ],
       "sources": [
@@ -830,7 +1475,7 @@
       "title": "Microsoft Azure AI Fundamentals",
       "level": "Foundational",
       "status": "Planned",
-      "description": "Foundational concepts of artificial intelligence, machine learning, computer vision, NLP, and generative AI workloads on Microsoft Azure.",
+      "description": "AI workloads and the Azure services used to build them. Study materials planned.",
       "path": "microsoft",
       "specs": {
         "duration": "45 minutes",
@@ -841,23 +1486,48 @@
       "domains": [
         {
           "name": "Describe Artificial Intelligence workloads and considerations",
-          "weight": 20
+          "weight": 20,
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Describe fundamental principles of machine learning on Azure",
-          "weight": 25
+          "weight": 25,
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Describe features of computer vision workloads on Azure",
-          "weight": 20
+          "weight": 20,
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Describe features of Natural Language Processing workloads on Azure",
-          "weight": 20
+          "weight": 20,
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Describe features of generative AI workloads on Azure",
-          "weight": 15
+          "weight": 15,
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900",
+            "note": "Official exam objectives."
+          }
         }
       ],
       "pdfs": [],
@@ -878,7 +1548,7 @@
       "title": "Microsoft Azure Fundamentals",
       "level": "Foundational",
       "status": "Planned",
-      "description": "Foundational knowledge of cloud concepts, core Azure architectural components, compute, networking, storage, governance, and cost management.",
+      "description": "Azure architecture, compute, networking, storage, and governance. Study materials planned.",
       "path": "microsoft",
       "specs": {
         "duration": "45 minutes",
@@ -889,15 +1559,30 @@
       "domains": [
         {
           "name": "Describe cloud concepts",
-          "weight": 30
+          "weight": 30,
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Describe Azure architecture and services",
-          "weight": 40
+          "weight": 40,
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+            "note": "Official exam objectives."
+          }
         },
         {
           "name": "Describe Azure management and governance",
-          "weight": 30
+          "weight": 30,
+          "credit": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+            "note": "Official exam objectives."
+          }
         }
       ],
       "pdfs": [],
@@ -910,6 +1595,52 @@
           "type": "Official Documentation"
         }
       ]
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Aishik Tokdar",
+      "url": "https://github.com/AishikTokdar"
+    },
+    {
+      "name": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    {
+      "name": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/credentials/"
+    },
+    {
+      "name": "Mohammed Abdullah Khan",
+      "url": "https://www.mohammedabdullahkhan.com/resources"
+    },
+    {
+      "name": "Nirav Kanani (kananinirav)",
+      "url": "https://github.com/kananinirav"
+    },
+    {
+      "name": "RonitSachdev",
+      "url": "https://github.com/RonitSachdev/aws-saa-c03-guides"
+    },
+    {
+      "name": "Christian Greciano",
+      "url": "https://psychedelic-cuticle-e74.notion.site/AWS-Solutions-Architect-Associate-SAA-C03-917631d1eb354a1f9bb355154879358d"
+    },
+    {
+      "name": "Stéphane Maarek / DataCumulus",
+      "url": "https://www.datacumulus.com/"
+    },
+    {
+      "name": "Jon Bonso / Tutorials Dojo",
+      "url": "https://portal.tutorialsdojo.com/"
+    },
+    {
+      "name": "Ditectrev contributors",
+      "url": "https://github.com/Ditectrev"
+    },
+    {
+      "name": "Michael Kenntenich (mkennten)",
+      "url": "https://github.com/mkennten/GH-900-Files"
     }
   ]
 }

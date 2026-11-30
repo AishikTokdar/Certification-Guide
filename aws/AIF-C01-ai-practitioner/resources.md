@@ -17,7 +17,7 @@ A categorized catalog of official documentation, study repositories, author reso
    - Resource Portal: [https://www.mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)
    - Material: AWS Certified AI Practitioner (AIF-C01) Complete Exam Notes (`01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf`), providing domain-by-domain breakdowns, exam-trigger tables, and domain cheatsheets condensed for exam week.
 
-3. **Nirav Kanan Community Study Notes Repository**:
+3. **Nirav Kanani Community Study Notes Repository**:
    - Repository: [https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master)
    - Material: Community study notes, topic deep-dives, architectural diagrams, AI/ML glossary, and 7 practice exam sets (MIT License).
 

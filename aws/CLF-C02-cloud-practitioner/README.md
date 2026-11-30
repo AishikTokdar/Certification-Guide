@@ -19,7 +19,7 @@ This guide consolidates and structures materials derived from the following prim
    - Resource Portal: [https://www.mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)
    - Material: AWS Certified Cloud Practitioner (CLF-C02) Complete Exam Notes ([`pdfs/01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf`](pdfs/01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf)), providing domain-by-domain breakdowns, exam-trigger tables, a master quick-fire contrast table, Feynman self-tests, and per-domain cheatsheets.
 
-3. **Nirav Kanan Open-Source Study Notes Repository**:
+3. **Nirav Kanani Open-Source Study Notes Repository**:
    - Repository: [kananinirav/AWS-Certified-Cloud-Practitioner-Notes](https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes)
    - Content: 19 modular section notes, single-file study outline, architecture diagrams, and 23 practice exam sets (licensed under MIT).
 
@@ -136,7 +136,7 @@ aws/CLF-C02-cloud-practitioner/
 ## Credits & Attribution
 
 - **Mohammed Abdullah Khan**: Author of the complete exam notes ([mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)), incorporated in `01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf`.
-- **Nirav Kanan**: Creator of the [AWS-Certified-Cloud-Practitioner-Notes](https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes) repository, whose 19 modular sections and 23 practice exam sets are structured under `study-notes/` and `practice-exams/` under the MIT License.
+- **Nirav Kanani**: Creator of the [AWS-Certified-Cloud-Practitioner-Notes](https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes) repository, whose 19 modular sections and 23 practice exam sets are structured under `study-notes/` and `practice-exams/` under the MIT License.
 - **Christian Greciano**: Compiler of the [AWS Cloud Practitioner (CLF-C02) Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-Cloud-Practitioner-CLF-C02-1cb86c7395e78094a7cfff1bcec54c81).
 - **Stéphane Maarek**: Author of the AWS Certified Cloud Practitioner course slides ([DataCumulus](https://www.datacumulus.com/)), provided in `02_AWS_CLF-C02_Course_Slides_Stephane_Maarek.pdf`.
 - **Jon Bonso / Tutorials Dojo**: Author of the Tutorials Dojo video course slides ([portal.tutorialsdojo.com](https://portal.tutorialsdojo.com/)), provided across `03`–`05` PDFs.

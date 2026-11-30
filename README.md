@@ -11,6 +11,8 @@ The repository is structured to scale across multiple certification providers, b
 
 ## Source Attribution and Primary References
 
+See [Resource attribution](ATTRIBUTION.md) for file-level author and source credits, original license notes, and creator provenance. Resources previously listed without a named author were created by Aishik Tokdar using Codex and Claude. The website also displays credits beside downloads, notes, and practice resources. Collection and formatting do not establish ownership of third-party material.
+
 This repository aggregates, structures, and builds upon resources from the following primary authors and official sources:
 
 - **Official AWS Certification Documentation**:
@@ -21,7 +23,7 @@ This repository aggregates, structures, and builds upon resources from the follo
 - **Mohammed Abdullah Khan Study Notes**:
   - Author Website & Resources: [mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)
   - Material: Author of the complete exam notes incorporated in [`aws/AIF-C01-ai-practitioner/pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf`](aws/AIF-C01-ai-practitioner/pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf), [`aws/SAA-C03-solutions-architect/pdfs/01_AWS_SAA-C03_Comprehensive_Study_Notes.pdf`](aws/SAA-C03-solutions-architect/pdfs/01_AWS_SAA-C03_Comprehensive_Study_Notes.pdf), and [`aws/CLF-C02-cloud-practitioner/pdfs/01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf`](aws/CLF-C02-cloud-practitioner/pdfs/01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf).
-- **Nirav Kanan Open-Source Study Notes Repositories (AIF-C01 & CLF-C02)**:
+- **Nirav Kanani Open-Source Study Notes Repositories (AIF-C01 & CLF-C02)**:
   - AIF-C01 Repository: [kananinirav/aws-certified-ai-practitioner-study-notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master)
   - CLF-C02 Repository: [kananinirav/AWS-Certified-Cloud-Practitioner-Notes](https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes)
   - Material: Modular section notes, architecture diagrams, glossaries, and practice test sets (MIT License).
@@ -191,6 +193,19 @@ Each PDF in [`microsoft/GH-900-github-foundations/pdfs/`](microsoft/GH-900-githu
 ---
 
 ## Adding New Certifications
+
+### Preview and validate the showcase
+
+With Node.js 22 or later installed, run:
+
+```sh
+node --test tests/site.test.mjs
+node scripts/build-site.mjs
+```
+
+The build validates every catalog directory, linked note, practice test, and PDF before creating `dist/`. Serve `dist/` with a local HTTP server to preview the website and PDF downloads. To validate references without building, run `node scripts/build-site.mjs --check`.
+
+Add new tracks to `site/data/certifications.json`; deployment automatically includes all PDFs listed in that manifest.
 
 To maintain structural consistency when adding new certifications, use the standardized blueprint:
 

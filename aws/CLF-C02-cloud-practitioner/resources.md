@@ -17,7 +17,7 @@ A categorized catalog of official AWS documentation, author portals, community s
    - Resource Portal: [https://www.mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)
    - Material: AWS Certified Cloud Practitioner (CLF-C02) Complete Exam Notes (`01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf`), providing domain-by-domain breakdowns, exam-trigger tables, a master quick-fire contrast table, Feynman self-tests, and per-domain cheatsheets.
 
-3. **Nirav Kanan Open-Source Study Notes Repository**:
+3. **Nirav Kanani Open-Source Study Notes Repository**:
    - Repository: [https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes](https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes)
    - License: MIT License
    - Material: 19 modular section notes, study outline, architecture diagrams, and 23 practice exam sets (`study-notes/` and `practice-exams/`).
