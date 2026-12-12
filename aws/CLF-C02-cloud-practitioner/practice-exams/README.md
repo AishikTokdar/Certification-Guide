@@ -1,6 +1,6 @@
 # CLF-C02 Practice Exams
 
-This directory contains 23 practice exam sets with answers and explanations for the AWS Certified Cloud Practitioner (CLF-C02) exam, adapted from [kananinirav/AWS-Certified-Cloud-Practitioner-Notes](https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes) under the MIT License.
+This directory contains 23 practice exam sets with answers and explanations for the AWS Certified Cloud Practitioner (CLF-C02) exam. [Aishik Tokdar](https://github.com/AishikTokdar) curated these adapted community materials for this repository. See the [MIT notice](../../../licenses/clf-c02-community-MIT.txt).
 
 ---
 

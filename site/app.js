@@ -125,17 +125,17 @@ function renderCards() {
 
   container.innerHTML = filtered.map(cert => {
     const isActive = cert.id === state.activeCertId;
+    const guideAvailable = cert.status === "Ready";
     const providerBadgeClass = cert.provider === "aws" ? "badge-aws" : "badge-azure";
-    const statusBadgeClass = cert.status === "Ready" ? "badge-ready" : (cert.status === "Upcoming" ? "badge-upcoming" : "badge-planned");
 
     return `
-      <div class="cert-card ${isActive ? 'active' : ''}" role="button" tabindex="0" aria-pressed="${isActive}" aria-controls="detail-view" data-cert-id="${escapeHtml(cert.id)}">
+      <div class="cert-card ${isActive ? 'active' : ''}" role="button" tabindex="0" aria-pressed="${isActive}" aria-controls="detail-view" data-cert-id="${escapeHtml(cert.id)}" data-guide="${guideAvailable ? "available" : "planned"}">
         <div>
           <div class="cert-card-header">
             <span class="cert-code">${escapeHtml(cert.code)}</span>
             <div class="cert-badges">
               <span class="badge ${providerBadgeClass}">${cert.provider === "aws" ? "AWS" : cert.id === "gh-900" ? "GitHub" : "Microsoft"}</span>
-              <span class="badge ${statusBadgeClass}">${cert.status}</span>
+              ${renderGuideBadge(guideAvailable)}
             </div>
           </div>
           <h3 class="cert-title">${escapeHtml(cert.title)}</h3>
@@ -144,7 +144,7 @@ function renderCards() {
         <div class="cert-footer">
           <span>${escapeHtml(cert.level)}</span>
           <span class="card-action">
-            ${cert.status === "Ready" ? "Open guide →" : "View planned track →"}
+            ${guideAvailable ? "Open guide →" : "View exam outline →"}
           </span>
         </div>
       </div>
@@ -159,6 +159,12 @@ function renderCards() {
       }
     });
   });
+}
+
+function renderGuideBadge(guideAvailable) {
+  return guideAvailable
+    ? '<span class="badge badge-ready">Guide available</span>'
+    : '<span class="badge badge-planned">Guide planned</span>';
 }
 
 function selectCertification(certId) {
@@ -181,6 +187,7 @@ function renderActiveDetail() {
   const cert = state.data.certifications.find(c => c.id === state.activeCertId);
   if (!cert) return;
 
+  const guideAvailable = cert.status === "Ready";
   const repoUrl = state.data.repo.url;
   const branch = state.data.repo.branch;
 
@@ -190,7 +197,7 @@ function renderActiveDetail() {
         <div class="detail-badges">
           <span class="brand-badge">${cert.provider === "aws" ? "AWS" : cert.id === "gh-900" ? "GitHub" : "Microsoft"}</span>
           <span class="brand-badge">${cert.code}</span>
-          <span class="badge ${cert.status === 'Ready' ? 'badge-ready' : 'badge-planned'}">${cert.status}</span>
+          ${renderGuideBadge(guideAvailable)}
         </div>
         <h2 id="detail-title">${escapeHtml(cert.title)}</h2>
         <div class="detail-subtitle">${escapeHtml(cert.description)}</div>
@@ -202,6 +209,8 @@ function renderActiveDetail() {
         </a>
       </div>
     </div>
+
+    ${guideAvailable ? "" : '<p class="planned-notice">Study materials are planned. You can review the exam blueprint and official resources below.</p>'}
 
     <!-- Exam Specifications -->
     <div class="specs-grid">
@@ -224,16 +233,13 @@ function renderActiveDetail() {
     </div>
   `;
 
-  html += `<nav class="detail-nav" aria-label="Guide sections">
+  html += `<nav class="detail-nav" aria-label="${guideAvailable ? "Guide sections" : "Exam outline sections"}">
     ${cert.pdfs?.length ? '<a href="#reading">Downloads</a>' : ''}
     ${cert.domains?.length ? '<a href="#blueprint">Blueprint</a>' : ''}
     ${cert.studyNotes?.length ? '<a href="#notes">Notes</a>' : ''}
     ${cert.practiceTests?.length ? '<a href="#practice">Practice</a>' : ''}
     <a href="#sources">Sources & credits</a>
   </nav>`;
-  if (cert.status !== "Ready") {
-    html += '<p class="section-caption">This track is planned. Study notes and downloads have not been added yet.</p>';
-  }
 
   // PDF Downloads Hub (if active cert has PDFs)
   if (cert.pdfs && cert.pdfs.length > 0) {
@@ -306,7 +312,7 @@ function renderActiveDetail() {
       <div class="links-grid">
         ${cert.studyNotes.map(n => `
           <a href="${repoUrl}/blob/${branch}/${n.file}" target="_blank" rel="noopener noreferrer" class="link-card">
-            <div><span class="link-title">${escapeHtml(n.title)}</span><span class="link-credit">${escapeHtml(n.credit?.name || "Credit pending")}${n.credit?.tools ? ` · created using ${escapeHtml(n.credit.tools)}` : ""}</span></div>
+            <div><span class="link-title">${escapeHtml(n.title)}</span>${renderLinkCredit(n.credit)}</div>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
           </a>
         `).join("")}
@@ -321,7 +327,7 @@ function renderActiveDetail() {
       <div class="links-grid">
         ${cert.practiceTests.map(t => `
           <a href="${repoUrl}/blob/${branch}/${t.file}" target="_blank" rel="noopener noreferrer" class="link-card">
-            <div><span class="link-title">${escapeHtml(t.name)}</span><span class="link-credit">${escapeHtml(t.credit?.name || "Credit pending")}${t.credit?.tools ? ` · created using ${escapeHtml(t.credit.tools)}` : ""}</span></div>
+            <div><span class="link-title">${escapeHtml(t.name)}</span>${renderLinkCredit(t.credit)}</div>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
           </a>
         `).join("")}
@@ -333,7 +339,7 @@ function renderActiveDetail() {
   if (cert.sources && cert.sources.length > 0) {
     html += `
       <h3 class="section-heading" id="sources">Sources & credits</h3>
-      <p class="section-caption">Original documentation, authors, and publishers. Source terms apply to their respective materials.</p>
+      <p class="section-caption">Official documentation, community resources, and repository adaptations. Source terms apply to their respective materials.</p>
       <div class="source-box">
         ${cert.sources.map(src => `
           <div class="source-item">
@@ -350,7 +356,15 @@ function renderActiveDetail() {
 
   html += `<p class="resource-credit">Collected by <a href="https://github.com/AishikTokdar">Aishik Tokdar</a>. <a href="${repoUrl}/blob/${branch}/ATTRIBUTION.md">Full file attribution and license notes</a>.</p>`;
   container.innerHTML = html;
+  container.setAttribute("data-guide", guideAvailable ? "available" : "planned");
   container.setAttribute("aria-labelledby", "detail-title");
+}
+
+function renderLinkCredit(credit) {
+  const name = credit?.name || "Credit pending";
+  const byline = credit?.role ? `${credit.role} ${name}` : name;
+  const tools = credit?.tools ? ` · created using ${credit.tools}` : "";
+  return `<span class="link-credit">${escapeHtml(byline + tools)}</span>`;
 }
 
 function initSearch() {

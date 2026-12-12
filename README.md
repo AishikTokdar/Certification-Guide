@@ -23,10 +23,10 @@ This repository aggregates, structures, and builds upon resources from the follo
 - **Mohammed Abdullah Khan Study Notes**:
   - Author Website & Resources: [mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)
   - Material: Author of the complete exam notes incorporated in [`aws/AIF-C01-ai-practitioner/pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf`](aws/AIF-C01-ai-practitioner/pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf), [`aws/SAA-C03-solutions-architect/pdfs/01_AWS_SAA-C03_Comprehensive_Study_Notes.pdf`](aws/SAA-C03-solutions-architect/pdfs/01_AWS_SAA-C03_Comprehensive_Study_Notes.pdf), and [`aws/CLF-C02-cloud-practitioner/pdfs/01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf`](aws/CLF-C02-cloud-practitioner/pdfs/01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf).
-- **Nirav Kanani Open-Source Study Notes Repositories (AIF-C01 & CLF-C02)**:
-  - AIF-C01 Repository: [kananinirav/aws-certified-ai-practitioner-study-notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master)
-  - CLF-C02 Repository: [kananinirav/AWS-Certified-Cloud-Practitioner-Notes](https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes)
-  - Material: Modular section notes, architecture diagrams, glossaries, and practice test sets (MIT License).
+- **AIF-C01 and CLF-C02 community materials**, curated by [Aishik Tokdar](https://github.com/AishikTokdar):
+  - AIF-C01: [Study notes](aws/AIF-C01-ai-practitioner/study-notes/study-guide.md) and [practice tests](aws/AIF-C01-ai-practitioner/practice-exams/tests-overview.md).
+  - CLF-C02: [Study notes and diagrams](aws/CLF-C02-cloud-practitioner/study-notes/README.md) and [practice tests](aws/CLF-C02-cloud-practitioner/practice-exams/README.md).
+  - The adapted material is covered by the [preserved MIT notices](ATTRIBUTION.md#preserved-upstream-notices).
 - **Christian Greciano Notion Study Notes (AIF-C01, CLF-C02, SAA-C03)**:
   - AIF-C01 Portal: [AWS AI Practitioner (AIF-C01) Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-AI-Practitioner-AIF-C01-10386c7395e780e89ea4c70bb061451b)
   - CLF-C02 Portal: [AWS Cloud Practitioner (CLF-C02) Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-Cloud-Practitioner-CLF-C02-1cb86c7395e78094a7cfff1bcec54c81)
@@ -224,7 +224,7 @@ To maintain structural consistency when adding new certifications, use the stand
 ## License & Credits
 
 - Complete study notes in `01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf`, `01_AWS_CLF-C02_Comprehensive_Study_Notes.pdf`, and `01_AWS_SAA-C03_Comprehensive_Study_Notes.pdf` are authored by [Mohammed Abdullah Khan](https://www.mohammedabdullahkhan.com/resources).
-- Modular study notes and practice exam sets for AIF-C01 and CLF-C02 are adapted from [kananinirav/aws-certified-ai-practitioner-study-notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes) and [kananinirav/AWS-Certified-Cloud-Practitioner-Notes](https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes) under the MIT License.
+- [Aishik Tokdar](https://github.com/AishikTokdar) curated the adapted AIF-C01 and CLF-C02 study notes and practice exams for this repository. See the [preserved MIT notices](ATTRIBUTION.md#preserved-upstream-notices).
 - Modular topic guides for SAA-C03 are adapted from [RonitSachdev/aws-saa-c03-guides](https://github.com/RonitSachdev/aws-saa-c03-guides/tree/main) under the [CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).
 - Supplemental Notion study notes are credited to Christian Greciano ([AIF-C01 Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-AI-Practitioner-AIF-C01-10386c7395e780e89ea4c70bb061451b) | [CLF-C02 Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-Cloud-Practitioner-CLF-C02-1cb86c7395e78094a7cfff1bcec54c81) | [SAA-C03 Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-Solutions-Architect-Associate-SAA-C03-917631d1eb354a1f9bb355154879358d)).
 - Course slide decks and study textbooks are credited to Stéphane Maarek ([DataCumulus](https://www.datacumulus.com/)) and Jon Bonso ([Tutorials Dojo](https://portal.tutorialsdojo.com/)).

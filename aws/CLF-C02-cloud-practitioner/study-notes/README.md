@@ -1,6 +1,6 @@
 # CLF-C02 Study Notes Index
 
-This directory contains modular markdown study notes, architecture diagrams, and a single-file study outline for the AWS Certified Cloud Practitioner (CLF-C02) exam, adapted from [kananinirav/AWS-Certified-Cloud-Practitioner-Notes](https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes) under the MIT License.
+This directory contains modular markdown study notes, architecture diagrams, and a single-file study outline for the AWS Certified Cloud Practitioner (CLF-C02) exam. [Aishik Tokdar](https://github.com/AishikTokdar) curated these adapted community materials for this repository. See the [MIT notice](../../../licenses/clf-c02-community-MIT.txt).
 
 ---
 

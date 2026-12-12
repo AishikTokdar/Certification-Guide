@@ -153,72 +153,80 @@
           "title": "Complete Single-File Study Guide",
           "file": "aws/AIF-C01-ai-practitioner/study-notes/study-guide.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "AI and ML Terminology Glossary",
           "file": "aws/AIF-C01-ai-practitioner/study-notes/glossary.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "Amazon Bedrock Deep Dive",
           "file": "aws/AIF-C01-ai-practitioner/study-notes/section/gen-ai/amazon-bedrock.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "Prompt Engineering Techniques",
           "file": "aws/AIF-C01-ai-practitioner/study-notes/section/gen-ai/prompt-engineering.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "Amazon SageMaker Services",
           "file": "aws/AIF-C01-ai-practitioner/study-notes/section/sagemaker/aws-sagemaker.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "AWS Managed AI Services Summary",
           "file": "aws/AIF-C01-ai-practitioner/study-notes/section/aws-managed-ai-services/aws-ai-services-summary.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "Responsible AI Guidelines",
           "file": "aws/AIF-C01-ai-practitioner/study-notes/section/ai-challenges-and-responsibilities/responsible-ai.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "AI Security and Privacy",
           "file": "aws/AIF-C01-ai-practitioner/study-notes/section/ai-challenges-and-responsibilities/security-and-privacy.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         }
       ],
@@ -227,72 +235,80 @@
           "name": "Practice Test 1",
           "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-01.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 2",
           "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-02.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 3",
           "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-03.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 4",
           "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-04.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 5",
           "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-05.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 6",
           "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-06.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 7",
           "file": "aws/AIF-C01-ai-practitioner/practice-exams/practice-test-07.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Tests Overview & Scoring",
           "file": "aws/AIF-C01-ai-practitioner/practice-exams/tests-overview.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         }
       ],
@@ -308,9 +324,9 @@
           "type": "Study Notes (AIF-C01 Complete Notes)"
         },
         {
-          "title": "Nirav Kanani Community Study Notes & Practice Tests",
-          "url": "https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master",
-          "type": "Open-Source Community Notes (MIT License)"
+          "title": "AI Practitioner Community Study Notes & Practice Tests",
+          "url": "https://github.com/AishikTokdar/Certification-Guide/blob/main/aws/AIF-C01-ai-practitioner/README.md",
+          "type": "Repository adaptation (MIT License)"
         },
         {
           "title": "Christian Greciano AIF-C01 Notion Notes",
@@ -751,72 +767,80 @@
           "title": "Complete Single-File Study Outline",
           "file": "aws/CLF-C02-cloud-practitioner/study-notes/study-guide.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "Cloud Computing & Global Infrastructure",
           "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/cloud_computing.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "AWS IAM & Access Management",
           "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/iam.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "Amazon EC2 & Pricing Models",
           "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/ec2.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "Amazon S3 & Hybrid Storage",
           "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/s3.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "Amazon VPC Networking",
           "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/vpc.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "Security & Compliance Services",
           "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/security_compliance.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "title": "Account Management, Billing & Support",
           "file": "aws/CLF-C02-cloud-practitioner/study-notes/sections/account_management_billing_support.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Adapted community notes · MIT license"
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         }
       ],
@@ -825,54 +849,60 @@
           "name": "23 Practice Exams Overview",
           "file": "aws/CLF-C02-cloud-practitioner/practice-exams/tests-overview.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 01",
           "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-01.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 02",
           "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-02.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 03",
           "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-03.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 04",
           "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-04.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         },
         {
           "name": "Practice Test 05",
           "file": "aws/CLF-C02-cloud-practitioner/practice-exams/practice-test-05.md",
           "credit": {
-            "name": "Nirav Kanani (kananinirav)",
-            "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-            "note": "Practice material adapted from community sources · MIT license. Overview compiled for this repository."
+            "name": "Aishik Tokdar",
+            "url": "https://github.com/AishikTokdar",
+            "note": "Curated for this repository from MIT-licensed community material.",
+            "role": "Curated by"
           }
         }
       ],
@@ -888,9 +918,9 @@
           "type": "Study Notes (CLF-C02 Complete Notes)"
         },
         {
-          "title": "Nirav Kanani Cloud Practitioner Notes & 23 Practice Exams",
-          "url": "https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes",
-          "type": "Open-Source Community Notes (MIT License)"
+          "title": "Cloud Practitioner Community Study Notes & Practice Tests",
+          "url": "https://github.com/AishikTokdar/Certification-Guide/blob/main/aws/CLF-C02-cloud-practitioner/README.md",
+          "type": "Repository adaptation (MIT License)"
         },
         {
           "title": "Christian Greciano CLF-C02 Notion Notes",
@@ -1613,10 +1643,6 @@
     {
       "name": "Mohammed Abdullah Khan",
       "url": "https://www.mohammedabdullahkhan.com/resources"
-    },
-    {
-      "name": "Nirav Kanani (kananinirav)",
-      "url": "https://github.com/kananinirav"
     },
     {
       "name": "RonitSachdev",

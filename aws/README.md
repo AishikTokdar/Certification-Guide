@@ -64,7 +64,7 @@ The complete study package for CLF-C02 is available in [**CLF-C02-cloud-practiti
 
 - **Curated PDF Collection**: 6 standardized PDFs covering the official exam guide, complete exam notes (Mohammed Abdullah Khan), Stéphane Maarek course slides, and Tutorials Dojo video course slides (Parts 1–3 by Jon Bonso).
 - **Official Exam Blueprint**: AWS domain task statements (1.1–4.4), technologies and concepts, and in-scope/out-of-scope service lists.
-- **Modular Study Notes**: 19 categorized markdown sections (`study-notes/sections/`) and architecture diagrams adapted from `kananinirav/AWS-Certified-Cloud-Practitioner-Notes` under MIT License.
+- **Modular Study Notes**: 19 categorized markdown sections (`study-notes/sections/`) and architecture diagrams curated by [Aishik Tokdar](https://github.com/AishikTokdar) from [MIT-licensed community material](../licenses/clf-c02-community-MIT.txt).
 - **Practice Test Suite**: 23 markdown practice exam sets (`practice-exams/`) with answers and explanations.
 - **Resources Catalog**: Direct links to AWS Cloud Adoption Framework, Well-Architected pillars, Christian Greciano Notion notes, and service documentation.
 

@@ -96,6 +96,28 @@ test('search shortcut leaves editing controls and modified shortcuts alone', () 
   assert.ok(app.element('search-input').focused);
 });
 
+test('available guides and planned exam outlines have distinct card and detail states', async () => {
+  const app = setup();
+  await app.run('loadCertifications()');
+  const cards = app.element('cert-grid').innerHTML;
+  const detail = app.element('detail-view');
+  assert.match(cards, /data-cert-id="aif-c01" data-guide="available"/);
+  assert.match(cards, /data-cert-id="az-900" data-guide="planned"/);
+  assert.match(cards, /Open guide/);
+  assert.match(cards, /View exam outline/);
+
+  app.run('selectCertification("az-900")');
+  assert.equal(detail.attributes['data-guide'], 'planned');
+  assert.match(detail.innerHTML, /class="planned-notice"/);
+  assert.match(detail.innerHTML, /id="blueprint"/);
+  assert.doesNotMatch(detail.innerHTML, /id="(?:reading|notes|practice)"/);
+
+  app.run('selectCertification("aif-c01")');
+  assert.equal(detail.attributes['data-guide'], 'available');
+  assert.match(detail.innerHTML, /id="reading"/);
+  assert.doesNotMatch(detail.innerHTML, /class="planned-notice"/);
+});
+
 test('copy command offers manual fallback when clipboard API is unavailable', async () => {
   const app = setup();
   app.run('initCloneButton()');
@@ -258,7 +280,7 @@ test('both palettes meet 4.5:1 text contrast on reading surfaces and buttons', (
     const block = css.slice(css.indexOf(selector)).split('}')[0];
     const colors = Object.fromEntries([...block.matchAll(/--([\w-]+):\s*(#[a-f\d]{6})/gi)].map(match => [match[1], match[2]]));
     for (const text of ['text-primary', 'text-secondary', 'text-muted', 'accent']) {
-      for (const bg of ['bg-primary', 'bg-secondary', 'bg-tertiary', 'bg-card-hover']) {
+      for (const bg of ['bg-primary', 'bg-secondary', 'bg-tertiary', 'bg-card-hover', 'guide-card', 'guide-card-hover']) {
         assert.ok(ratio(colors[text], colors[bg]) >= 4.5, `${selector}: ${text} on ${bg}`);
       }
     }

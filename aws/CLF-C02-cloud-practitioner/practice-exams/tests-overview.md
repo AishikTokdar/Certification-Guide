@@ -2,7 +2,7 @@
 
 Practice question sets covering Cloud Concepts (24%), Security and Compliance (30%), Cloud Technology and Services (34%), and Billing, Pricing, and Support (12%).
 
-Adapted from [kananinirav/AWS-Certified-Cloud-Practitioner-Notes](https://github.com/kananinirav/AWS-Certified-Cloud-Practitioner-Notes) (MIT License).
+[Aishik Tokdar](https://github.com/AishikTokdar) curated these adapted community practice exams for this repository. See the [MIT notice](../../../licenses/clf-c02-community-MIT.txt).
 
 ## Available Practice Sets
 

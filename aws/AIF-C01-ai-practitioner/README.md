@@ -19,8 +19,8 @@ This guide consolidates and structures materials derived from the following sour
    - Resource Portal: [https://www.mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)
    - Material: AWS Certified AI Practitioner Complete Exam Notes ([`pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf`](pdfs/01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf)), containing domain-by-domain breakdowns, exam-trigger tables, and domain cheatsheets condensed for exam week.
 
-3. **Nirav Kanani Open-Source Study Notes Repository**:
-   - Repository: [kananinirav/aws-certified-ai-practitioner-study-notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master)
+3. **Community study notes and practice tests**, curated by [Aishik Tokdar](https://github.com/AishikTokdar):
+   - [Study guide](study-notes/study-guide.md) and [practice test overview](practice-exams/tests-overview.md). See the [MIT notice](../../licenses/aif-c01-community-MIT.txt).
    - Content: Modular section notes, concept summaries, architectural diagrams, AI/ML glossary, and 7 practice test sets (licensed under MIT).
 
 4. **Christian Greciano Notion Study Notes**:
@@ -149,6 +149,6 @@ aws/AIF-C01-ai-practitioner/
 ## Credits & Attribution
 
 - **Mohammed Abdullah Khan**: Author of the complete exam notes ([mohammedabdullahkhan.com/resources](https://www.mohammedabdullahkhan.com/resources)), incorporated in `01_AWS_AIF-C01_Comprehensive_Study_Notes.pdf`.
-- **Nirav Kanani**: Creator of the [aws-certified-ai-practitioner-study-notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes) repository, whose modular notes and practice tests are structured under `study-notes/` and `practice-exams/` under the MIT License.
+- [Aishik Tokdar](https://github.com/AishikTokdar) curated the adapted community notes and practice tests for this repository. See the [MIT notice](../../licenses/aif-c01-community-MIT.txt).
 - **Christian Greciano**: Compiler of the [AWS AI Practitioner (AIF-C01) Notion Notes](https://psychedelic-cuticle-e74.notion.site/AWS-AI-Practitioner-AIF-C01-10386c7395e780e89ea4c70bb061451b), referenced for supplemental AIF-C01 study coverage.
 - **Amazon Web Services**: For official exam blueprint specifications, domain guidelines, and training materials.
